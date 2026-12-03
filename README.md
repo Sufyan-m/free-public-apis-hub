@@ -338,6 +338,7 @@ Utilities for development, HTTP testing, data visualization, and application int
 | 28 | [HTTPBin](https://httpbin.org/) | 🟢 No Key | `https://httpbin.org/get` | HTTP Request Tester |
 | 29 | [QR Server API](https://goqr.me/api/) | 🟢 No Key | `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=HelloWorld` | QR Code Generator |
 | 30 | [REST Countries](https://restcountries.com/) | 🟢 No Key | `https://restcountries.com/v3.1/name/pakistan` | Country Information App |
+| 51 | [Melega Space Public Read API (beta)](https://melega.space/developers) | 🟢 No Key | `https://melega.space/api/public/platform/catalogue` | Prototype a Web3 discovery API browser. Reasonable non-commercial polling with source attribution. |
 
 ---
 
