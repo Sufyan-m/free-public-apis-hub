@@ -278,6 +278,7 @@ Gaming databases, Pokémon information, game deals, and competitive gaming stati
 | 08 | [CheapShark](https://apidocs.cheapshark.com/) | 🟢 No Key | `https://www.cheapshark.com/api/1.0/deals?storeID=1` | Game Deals Tracker |
 | 09 | [Chess.com Published Data](https://www.chess.com/news/view/published-data-api) | 🟢 No Key | `https://api.chess.com/pub/player/hikaru` | Chess Statistics Dashboard |
 | 10 | [OpenDota](https://docs.opendota.com/) | 🟢 No Key | `https://api.opendota.com/api/heroStats` | Dota 2 Statistics App |
+| 51 | [TypeMatchup](https://www.typematchup.org/openapi.json) | 🟢 No Key | `https://www.typematchup.org/api/agent/search?q=garchomp` | Pokémon team type lookup CLI |
 
 ---
 
