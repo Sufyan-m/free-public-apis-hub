@@ -3,10 +3,6 @@
 
 # 🌐 Free Public APIs Hub
 
-### 50 APIs. Endless Possibilities. Zero Cost to Get Started.
-
-**Discover, explore, and integrate free public APIs into your next Python project.**
-
 A curated collection of 50 public APIs for Python developers, automation engineers, and Telegram/Discord bot builders.
 
 <br/>
@@ -56,7 +52,7 @@ A curated collection of 50 public APIs for Python developers, automation enginee
 
 ## 📖 About the Project
 
-**Free Public APIs Hub** is an open-source collection of 50 public APIs covering multiple development categories.
+**Free Public APIs Hub** is an open-source collection of 50+ public APIs covering multiple development categories.
 
 Finding useful APIs is easy. Finding suitable APIs with understandable documentation, accessible endpoints, and practical use cases is where things become interesting.
 
@@ -77,7 +73,7 @@ Whether you're learning Python, building automation scripts, developing Telegram
 
 | Feature | Description |
 |---|---|
-| 🌐 50 APIs | Ten development categories |
+| 🌐 50+  APIs | Ten development categories |
 | 🔓 Keyless Access | Discover APIs that need no authentication |
 | 🔑 Free-Key APIs | Explore services with free registration tiers |
 | 🐍 Python Support | Examples using the Requests library |
@@ -240,7 +236,7 @@ requests>=2.31.0
 
 # 🌐 API Directory
 
-**50 APIs across 10 categories.**
+** 50+ APIs across 10 categories.**
 
 Authentication labels:
 
