@@ -1,15 +1,13 @@
-
 <div align="center">
 
-# 🌐 Free Public APIs Hub
+# 🌐 Public API Library
 
-A curated collection of 50 public APIs for Python developers, automation engineers, and Telegram/Discord bot builders.
+A directory of public APIs with documentation links, example endpoints, and authentication notes.
 
 <br/>
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![APIs](https://img.shields.io/badge/APIs-50-2ea44f?style=for-the-badge)](#-api-directory)
-[![Keyless](https://img.shields.io/badge/Keyless-Ready-blue?style=for-the-badge)](#-authentication-guide)
+[![APIs](https://img.shields.io/badge/APIs-51-2ea44f?style=for-the-badge)](#-api-directory)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github)](#-contributing)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
@@ -26,7 +24,6 @@ A curated collection of 50 public APIs for Python developers, automation enginee
 
 ## 📌 Table of Contents
 
-- [About the Project](#-about-the-project)
 - [Features](#-features)
 - [Quick Start](#-quick-start)
 - [Interactive Python CLI Tester](#-interactive-python-cli-tester)
@@ -50,37 +47,18 @@ A curated collection of 50 public APIs for Python developers, automation enginee
 
 ---
 
-## 📖 About the Project
-
-**Free Public APIs Hub** is an open-source collection of 50+ public APIs covering multiple development categories.
-
-Finding useful APIs is easy. Finding suitable APIs with understandable documentation, accessible endpoints, and practical use cases is where things become interesting.
-
-This repository aims to make that process easier.
-
-Whether you're learning Python, building automation scripts, developing Telegram bots, or experimenting with external services, this collection provides a starting point.
-
-### 🎯 Project Goals
-
-- Make API discovery easier for beginners.
-- Encourage practical Python development.
-- Provide examples of real-world HTTP requests.
-- Introduce developers to REST and GraphQL.
-- Encourage API-based automation projects.
-- Build a community-maintained API directory.
-
 ## ✨ Features
 
 | Feature | Description |
 |---|---|
-| 🌐 50+  APIs | Ten development categories |
-| 🔓 Keyless Access | Discover APIs that need no authentication |
-| 🔑 Free-Key APIs | Explore services with free registration tiers |
-| 🐍 Python Support | Examples using the Requests library |
-| 🧪 Interactive CLI | Test selected APIs from your terminal |
-| 💡 Project Ideas | Practical inspiration for every category |
-| 📚 Documentation | Direct links to official documentation |
-| 🤝 Open Source | Community contributions welcome |
+| 🌐 51 APIs | Grouped into ten categories |
+| 🔓 No-key APIs | Endpoints that do not require an API key |
+| 🔑 API keys | Entries that require registration or a key are marked |
+| 🐍 Python examples | Requests-based examples |
+| 🧪 CLI tester | Test selected endpoints from the terminal |
+| 💡 Project ideas | Suggested uses for selected APIs |
+| 📚 Documentation | Links to API documentation |
+| 🤝 Contributions | Add APIs or improve existing entries |
 
 ---
 
@@ -117,15 +95,9 @@ pip install -r requirements.txt
 python main.py
 ```
 
-You're ready to explore the interactive API tester.
-
 ---
 
 ## 💻 Interactive Python CLI Tester
-
-The repository includes an interactive command-line application called `main.py`.
-
-It demonstrates how Python can communicate with external APIs and retrieve useful information.
 
 ### Available Demonstrations
 
@@ -138,34 +110,9 @@ It demonstrates how Python can communicate with external APIs and retrieve usefu
 | 05 | 😂 Developer Jokes | Retrieve programming jokes |
 | 00 | 🚪 Exit | Close the application |
 
-### Example CLI Interface
-
-```text
-========================================
-          FREE PUBLIC APIs HUB
-========================================
-
-[1] Anime Explorer
-[2] Crypto Prices (PKR)
-[3] Karachi Weather
-[4] Free PC Games
-[5] Developer Jokes
-
-[0] Exit
-
-========================================
-Select an option:
-```
-
-*Illustrative interface. Actual output depends on the implementation of `main.py`.*
-
 ---
 
 ## 🐍 Python Example
-
-You don't need a complicated application to start working with APIs.
-
-Here's a simple example using the Jikan API.
 
 ```python
 import requests
@@ -198,8 +145,6 @@ print(data["data"][0]["title"])
 ```
 
 </details>
-
-*Simplified illustrative response showing selected fields.*
 
 ### Understanding the Code
 
@@ -236,7 +181,7 @@ requests>=2.31.0
 
 # 🌐 API Directory
 
-** 50+ APIs across 10 categories.**
+**51 APIs across 10 categories.**
 
 Authentication labels:
 
@@ -248,8 +193,6 @@ Authentication labels:
 ---
 
 ## 🎌 1. Anime & Manga
-
-Anime databases, manga discovery, characters, and anime information.
 
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
@@ -265,8 +208,6 @@ Anime databases, manga discovery, characters, and anime information.
 
 ## 🎮 2. Gaming & Esports
 
-Gaming databases, Pokémon information, game deals, and competitive gaming statistics.
-
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
 | 06 | [PokéAPI](https://pokeapi.co/docs/v2) | 🟢 No Key | `https://pokeapi.co/api/v2/pokemon/pikachu` | Pokémon Explorer |
@@ -280,8 +221,6 @@ Gaming databases, Pokémon information, game deals, and competitive gaming stati
 
 ## 💰 3. Crypto, Stocks & Currency Exchange
 
-Cryptocurrency market information, exchange rates, and financial data.
-
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
 | 11 | [Binance API](https://developers.binance.com/docs/binance-spot-api-docs) | 🟢 No Key | `https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT` | Crypto Price Tracker |
@@ -290,13 +229,11 @@ Cryptocurrency market information, exchange rates, and financial data.
 | 14 | [CoinGecko](https://docs.coingecko.com/) | 🟡 Free Key | `https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd` | Cryptocurrency Portfolio Viewer |
 | 15 | [Alpha Vantage](https://www.alphavantage.co/documentation/) | 🟡 Free Key | `https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=YOUR_API_KEY` | Stock Market Dashboard |
 
-*Financial data may be delayed or subject to free-tier restrictions. These APIs are for development and educational projects, not financial advice.*
+*Financial data may be delayed or subject to free-tier restrictions.*
 
 ---
 
 ## 🌤️ 4. Weather, Air Quality & Geolocation
-
-Weather forecasts, environmental information, sunrise times, and geolocation.
 
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
@@ -309,8 +246,6 @@ Weather forecasts, environmental information, sunrise times, and geolocation.
 ---
 
 ## 🤖 5. AI, LLMs & Natural Language Processing
-
-Language processing, AI model access, and text-based applications.
 
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
@@ -326,8 +261,6 @@ Language processing, AI model access, and text-based applications.
 
 ## 🛠️ 6. Developer Tools, QR Codes & Testing
 
-Utilities for development, HTTP testing, data visualization, and application integration.
-
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
 | 26 | [GitHub REST API](https://docs.github.com/en/rest) | 🟢 No Key | `https://api.github.com/users/Sufyan-m` | GitHub Profile Analyzer |
@@ -339,8 +272,6 @@ Utilities for development, HTTP testing, data visualization, and application int
 ---
 
 ## 🎬 7. Movies, TV Shows & Music
-
-Explore movies, television series, music metadata, and entertainment information.
 
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
@@ -356,8 +287,6 @@ Explore movies, television series, music metadata, and entertainment information
 
 ## 📚 8. Knowledge, Books, Science & Space
 
-Discover encyclopedic information, books, space exploration, and scientific datasets.
-
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
 | 36 | [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/) | 🟢 No Key | `https://en.wikipedia.org/api/rest_v1/page/summary/Python_(programming_language)` | Wikipedia Search Tool |
@@ -371,8 +300,6 @@ Discover encyclopedic information, books, space exploration, and scientific data
 ---
 
 ## 🍔 9. Food, Health & Fitness
-
-Food databases, recipes, nutritional information, and exercise-related datasets.
 
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
@@ -388,8 +315,6 @@ Food databases, recipes, nutritional information, and exercise-related datasets.
 
 ## 🎯 10. Fun, Trivia, Quotes & Animals
 
-Random trivia, jokes, advice, and animal-related information.
-
 | # | API Name | Auth | Working Test Endpoint | Best Project Use Case |
 |---|---|---|---|---|
 | 46 | [Open Trivia DB](https://opentdb.com/api_config.php) | 🟢 No Key | `https://opentdb.com/api.php?amount=10&type=multiple` | Quiz Application |
@@ -402,13 +327,9 @@ Random trivia, jokes, advice, and animal-related information.
 
 ## 🔐 Authentication Guide
 
-Public APIs generally fall into two authentication categories.
-
 ### 🟢 No Key Required
 
-These APIs allow public requests without registering for an API token.
-
-Example:
+Example request:
 
 ```python
 import requests
@@ -426,9 +347,7 @@ print(pokemon["height"])
 
 ### 🟡 Free API Key Required
 
-Some services require registration before accessing their endpoints.
-
-Example:
+Example request (replace the key with your own):
 
 ```python
 import requests
@@ -466,11 +385,9 @@ Always check:
 
 ## 🔒 Security Best Practices
 
-API keys are credentials. Treat them accordingly.
-
 **Never commit private API keys to GitHub.**
 
-Recommended practices:
+Use these practices:
 
 1. Store credentials in environment variables.
 2. Use `.env` for local development.
@@ -495,13 +412,9 @@ __pycache__/
 *.pyc
 ```
 
-For larger applications, consider a dedicated secrets manager.
-
 ---
 
 ## 🧪 API Testing Recommendations
-
-Before integrating an API into an application, examine its behavior.
 
 | Test | What to Verify |
 |---|---|
@@ -545,8 +458,6 @@ except ValueError:
 
 ## 💡 Project Ideas
 
-Turn API experiments into practical development projects.
-
 | Difficulty | Project | Suggested APIs |
 |---|---|---|
 | Beginner | Random Joke Generator | JokeAPI |
@@ -565,19 +476,9 @@ Turn API experiments into practical development projects.
 | Advanced | AI-Powered Assistant | Gemini / Groq |
 | Advanced | Personal Data Dashboard | Multiple APIs |
 
-**Recommended learning path:**
-
-Start with one endpoint, understand its response, write a small Python function, and gradually combine multiple APIs.
-
-The goal is not simply to send requests. It's to understand how external services become part of real applications.
-
 ---
 
 ## 🤝 Contributing
-
-Contributions are welcome!
-
-This project aims to grow into a useful, community-maintained resource for developers.
 
 ### What Can You Contribute?
 
@@ -593,8 +494,6 @@ This project aims to grow into a useful, community-maintained resource for devel
 ### Contribution Workflow
 
 **1. Fork the repository**
-
-Click the Fork button on GitHub.
 
 **2. Clone your fork**
 
@@ -616,7 +515,7 @@ git checkout -b feature/add-new-api
 
 **5. Make your changes**
 
-Follow the existing formatting and category structure.
+Add the API in the relevant category and follow the table format.
 
 **6. Commit your changes**
 
@@ -633,11 +532,11 @@ git push origin feature/add-new-api
 
 **8. Open a Pull Request**
 
-Submit your changes to the original repository.
+Describe the API and include any authentication or usage limits.
 
 ### API Submission Guidelines
 
-Before submitting an API, ensure that:
+Check each API before submitting it:
 
 - The service has official documentation.
 - The endpoint uses HTTPS.
@@ -647,46 +546,20 @@ Before submitting an API, ensure that:
 - The API is relevant to developers.
 - The entry is not already listed.
 
-Broken or discontinued APIs should be reported so the directory can be maintained.
-
 ---
 
 ## 📜 License
 
-This project is licensed under the **MIT License**.
-
-You are free to use, modify, distribute, and build upon this project according to the terms of the license.
-
-See the [LICENSE](LICENSE) file for details.
-
----
-
-## ⭐ Support the Project
-
-If this repository helps you discover APIs or build something interesting:
-
-- ⭐ Star the repository.
-- 🍴 Fork it and experiment.
-- 🐛 Report bugs.
-- 💡 Suggest new APIs.
-- 🤝 Contribute improvements.
-
-Every contribution helps make this resource more useful.
+Released under the MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
 <div align="center">
 
-## 🌐 Free Public APIs Hub
-
-**Discover APIs. Build Projects. Keep Learning.**
+## 🌐 Public API Library
 
 Created and maintained by **[@Sufyan-m](https://github.com/Sufyan-m)**
 
 [GitHub Profile](https://github.com/Sufyan-m) · [Repository](https://github.com/Sufyan-m/free-public-apis-hub)
-
-<sub>Built for developers, learners, and open-source enthusiasts.</sub>
-
-**⭐ If you find this project useful, consider giving it a star!**
 
 </div>
