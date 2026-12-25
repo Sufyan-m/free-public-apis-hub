@@ -228,6 +228,7 @@ Authentication labels:
 | 13 | [Frankfurter](https://frankfurter.dev/) | 🟢 No Key | `https://api.frankfurter.dev/v2/rates?base=USD&quotes=PKR` | Currency Converter |
 | 14 | [CoinGecko](https://docs.coingecko.com/) | 🟡 Free Key | `https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd` | Cryptocurrency Portfolio Viewer |
 | 15 | [Alpha Vantage](https://www.alphavantage.co/documentation/) | 🟡 Free Key | `https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=YOUR_API_KEY` | Stock Market Dashboard |
+| 52 | [TronixRent](https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0) | 🟢 No Key | `https://tronix.rent/v1/dashboard` | TRON Energy and Bandwidth cost comparison (free quotes, paid rental) |
 
 *Financial data may be delayed or subject to free-tier restrictions.*
 
