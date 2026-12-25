@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌐 Public API Library 📚
+# 🌐 Free Public APIs Hub 🌐 📚
 
 A directory of public APIs with documentation links, example endpoints,
 and authentication notes.
