@@ -308,6 +308,7 @@ Authentication labels:
 | 43 | [Fruityvice](https://www.fruityvice.com/) | 🟢 No Key | `https://www.fruityvice.com/api/fruit/all` | Fruit Information App |
 | 44 | [USDA FoodData Central](https://fdc.nal.usda.gov/api-guide.html) | 🟡 Free Key | `https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY&query=apple` | Food Data Explorer |
 | 45 | [wger Workout Manager](https://wger.de/en/software/api) | 🟢 No Key* | `https://wger.de/api/v2/exerciseinfo/?language=2&limit=5` | Exercise Information App |
+| 52 | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | 🟢 No Key | `https://healthvietnam.com/api/search.json?q=diabetes` | Clinical & Nutrition Knowledge API |
 
 *Check the provider's current API authentication and access requirements before relying on anonymous access. Food and exercise data are informational, not personalized medical or fitness advice.*
 
