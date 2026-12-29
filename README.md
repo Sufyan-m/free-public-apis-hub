@@ -1,148 +1,137 @@
 <div align="center">
 
-# 🌐 Free Public APIs Hub 🌐 📚
+# Free Public APIs Hub
 
-A directory of public APIs with documentation links, example endpoints,
-and authentication notes.
+**Discover APIs. Explore endpoints. Build something useful.**
 
-<br/>
+A curated, documentation-first directory of public APIs for developers, students, and builders — organized by category with official documentation links, copy-ready endpoints, honest authentication notes, and beginner-friendly Python examples.
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![APIs](https://img.shields.io/badge/APIs-53-2ea44f?style=for-the-badge)](#-api-directory)
-[![PRs
-Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github)](#-contributing)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+[![APIs](https://img.shields.io/badge/APIs-53-2ea44f?style=flat-square)](#api-directory)
+[![Categories](https://img.shields.io/badge/Categories-15-0969da?style=flat-square)](#expansion-roadmap)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](#quick-start)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-<br/>
-
-[Explore APIs](#-api-directory) · [Quick Start](#-quick-start) · [CLI
-Tester (planned)](#-planned-interactive-python-cli-tester) ·
-[Contributing](#-contributing)
+[Explore the API Directory](#api-directory) · [Quick Start](#quick-start) · [Authentication Guide](#authentication-and-api-usage-guide) · [Expansion Roadmap](#expansion-roadmap) · [Contributing](#contributing)
 
 </div>
 
-------------------------------------------------------------------------
+---
 
-## 📌 Table of Contents
+## Project Overview
 
-- [Features](#-features)
-- [Quick Start](#-quick-start)
-- [Planned CLI Tester](#-planned-interactive-python-cli-tester)
-- [Python Example](#-python-example)
-- [Repository Structure](#-repository-structure)
-- [API Directory](#-api-directory)
-  - [Anime & Manga](#-1-anime--manga)
-  - [Gaming & Esports](#-2-gaming--esports)
-  - [Cryptocurrency & Market Data](#-3-cryptocurrency--market-data)
-  - [Currency & Stock Market Data](#-4-currency--stock-market-data)
-  - [Weather & Air Quality](#-5-weather--air-quality)
-  - [Geolocation, IP & Country Data](#-6-geolocation-ip--country-data)
-  - [AI, LLMs & Language](#-7-ai-llms--language)
-  - [Developer Tools, Testing & QR
-    Codes](#-8-developer-tools-testing--qr-codes)
-  - [Movies & TV Shows](#-9-movies--tv-shows)
-  - [Music & Audio](#-10-music--audio)
-  - [Books & Knowledge](#-11-books--knowledge)
-  - [Science, Space & Biodiversity](#-12-science-space--biodiversity)
-  - [Food & Nutrition](#-13-food--nutrition)
-  - [Health & Fitness Information](#-14-health--fitness-information)
-  - [Fun, Trivia & Animals](#-15-fun-trivia--animals)
-- [Category Growth Roadmap](#-category-growth-roadmap)
-- [Authentication Guide](#-authentication-guide)
-- [Security](#-security-best-practices)
-- [API Testing Recommendations](#-api-testing-recommendations)
-- [Project Ideas](#-project-ideas)
-- [Contributing](#-contributing)
-- [License](#-license)
+**Free Public APIs Hub** is an open-source reference directory of public APIs maintained as a clean, searchable repository. It is **not** a hosted API gateway, CLI application, or automated uptime monitor — it is a practical catalog designed to take you from *"What API can I use?"* to a working HTTP request as quickly as possible.
 
-------------------------------------------------------------------------
+### Who this is for
 
-## ✨ Features
+- **Students and beginners** learning how REST, GraphQL, JSON responses, and HTTP headers work in Python.
+- **Indie developers and hackathon builders** looking for free-tier or no-key data sources to prototype tools.
+- **Contributors** who want to share reliable public APIs or help verify and improve existing entries.
 
-| Feature             | Description                                                             |
-|---------------------|-------------------------------------------------------------------------|
-| 🌐 53 APIs          | Organized into 15 focused categories                                    |
-| 🔓 No-key APIs      | Public endpoints that do not require an API key for the example request |
-| 🔑 Free-key APIs    | Key-required entries are clearly marked                                 |
-| 🐍 Python examples  | Beginner-friendly examples using `requests`                             |
-| 🧭 Category roadmap | Clear room to grow each category to at least five APIs                  |
-| 💡 Project ideas    | Suggested uses for selected APIs                                        |
-| 📚 Documentation    | Links to provider documentation                                         |
-| 🤝 Contributions    | Add APIs or improve existing entries                                    |
+### Why authentication accuracy matters
 
-------------------------------------------------------------------------
+Many API lists label everything as "free" without telling you that an endpoint actually requires a `POST` body, a bearer token, a custom `User-Agent`, or an account key with strict daily caps. This directory distinguishes between **genuinely keyless GET endpoints**, **restricted public demo keys**, and **free-tier API keys** so you know what to expect before writing code.
 
-## 🚀 Quick Start
+---
 
-This repository is an API directory and learning reference. You can
-browse the API tables, open the provider documentation, and try the
-example endpoints. It does not currently include a runnable `main.py`
-application or a `requirements.txt` file.
+## Features
+
+### Available Now
+
+| Capability | Details |
+|---|---|
+| **Categorized API Catalog** | 53 unique APIs organized across 15 focused categories. |
+| **Honest Authentication Labels** | Clearly separates no-key endpoints, limited public demos, and free-key tiers. |
+| **Copy-Ready Endpoints & Methods** | Inline URLs paired with exact HTTP methods (`GET`, `POST`, `POST (GraphQL)`). |
+| **Official Documentation Links** | Direct links to provider docs and API guides. |
+| **Python Usage & Error Handling** | Practical `requests` examples using timeouts, status checks, and environment variables. |
+| **Structured Contribution Setup** | Dedicated [CONTRIBUTING.md](CONTRIBUTING.md), entry template, and PR checklist. |
+
+### Planned (Not Yet Implemented)
+
+- Interactive Python CLI API explorer and endpoint tester.
+- Automated link and endpoint health verification scripts.
+- Expanded category coverage (225+ APIs initially, 20–30+ categories long term).
+
+---
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Repository Structure](#repository-structure)
+- [API Directory](#api-directory)
+  - [1. Anime & Manga](#1-anime--manga)
+  - [2. Gaming & Esports](#2-gaming--esports)
+  - [3. Cryptocurrency & Market Data](#3-cryptocurrency--market-data)
+  - [4. Currency & Stock Market Data](#4-currency--stock-market-data)
+  - [5. Weather & Air Quality](#5-weather--air-quality)
+  - [6. Geolocation, IP & Country Data](#6-geolocation-ip--country-data)
+  - [7. AI, LLMs & Language](#7-ai-llms--language)
+  - [8. Developer Tools, Testing & QR Codes](#8-developer-tools-testing--qr-codes)
+  - [9. Movies & TV Shows](#9-movies--tv-shows)
+  - [10. Music & Audio](#10-music--audio)
+  - [11. Books & Knowledge](#11-books--knowledge)
+  - [12. Science, Space & Biodiversity](#12-science-space--biodiversity)
+  - [13. Food & Nutrition](#13-food--nutrition)
+  - [14. Health & Fitness Information](#14-health--fitness-information)
+  - [15. Fun, Trivia & Animals](#15-fun-trivia--animals)
+  - [Provider & Endpoint Notes](#provider--endpoint-notes)
+- [Authentication and API Usage Guide](#authentication-and-api-usage-guide)
+- [API Testing and Troubleshooting](#api-testing-and-troubleshooting)
+- [Project Ideas](#project-ideas)
+- [Expansion Roadmap](#expansion-roadmap)
+- [Future Features and Roadmap](#future-features-and-roadmap)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
+
+## Quick Start
+
+This repository is a documentation-first resource — there is no `main.py`, package installer, or background service to configure. You can browse the tables directly on GitHub or clone the repository locally to keep it as a reference while coding.
 
 ### 1. Clone the repository
 
-``` bash
+```bash
 git clone https://github.com/Sufyan-m/free-public-apis-hub.git
 ```
 
 ### 2. Enter the project directory
 
-``` bash
+```bash
 cd free-public-apis-hub
 ```
 
-### 3. Try a Python example
+### 3. Install `requests` (only if running the Python examples)
 
-The Python examples use the `requests` package. Install it if you want
-to run those examples:
-
-``` bash
+```bash
 python -m pip install requests
 ```
 
-------------------------------------------------------------------------
+### 4. Send your first API request
 
-## 🧪 Planned: Interactive Python CLI Tester
+Save this snippet in a local test script (for example, `test_api.py`) or run it in a Python shell:
 
-A terminal-based API tester is a future project idea, not a feature
-currently included in this repository. These are possible demonstrations
-for a future implementation:
-
-| Option | Planned Feature    | Description                   |
-|--------|--------------------|-------------------------------|
-| 01     | 🎌 Anime Explorer  | Retrieve anime information    |
-| 02     | 💰 Crypto in PKR   | Explore cryptocurrency prices |
-| 03     | 🌤️ Karachi Weather | Retrieve weather information  |
-| 04     | 🎮 Free PC Games   | Discover free-to-play games   |
-| 05     | 😂 Developer Jokes | Retrieve programming jokes    |
-
-------------------------------------------------------------------------
-
-## 🐍 Python Example
-
-Install `requests` first if it is not already available:
-
-``` bash
-python -m pip install requests
-```
-
-``` python
+```python
 import requests
 
 url = "https://api.jikan.moe/v4/anime?q=naruto&limit=1"
 
 response = requests.get(url, timeout=10)
 response.raise_for_status()
-data = response.json()
-print(data["data"][0]["title"])
+
+payload = response.json()
+anime = payload["data"][0]
+
+print(f"Title: {anime['title']} | Episodes: {anime['episodes']}")
 ```
 
-### Sample JSON Response
-
 <details>
-<summary>📦 Click to expand the example response</summary>
+<summary>Sample JSON response structure (abbreviated)</summary>
 
-``` json
+```json
 {
   "data": [
     {
@@ -158,337 +147,364 @@ print(data["data"][0]["title"])
 
 </details>
 
-### Understanding the Code
+**What this code does:**
+1. Sets a `timeout=10` so your script does not hang indefinitely if an API server is slow.
+2. Calls `response.raise_for_status()` to catch HTTP errors (`4xx`/`5xx`) before parsing.
+3. Parses the response body with `.json()` and extracts the fields you need.
 
-1.  Import the `requests` library.
-2.  Define the API endpoint.
-3.  Send an HTTP GET request.
-4.  Check the HTTP response.
-5.  Convert JSON into Python data.
-6.  Access the required information.
+---
 
-------------------------------------------------------------------------
+## Repository Structure
 
-## 📂 Repository Structure
-
-The repository currently works as a documentation-first API directory:
-
-``` text
+```text
 free-public-apis-hub/
-└── README.md
+├── .github/
+│   └── PULL_REQUEST_TEMPLATE.md   # Checklist for API submissions and doc updates
+├── docs/
+│   └── API_ENTRY_TEMPLATE.md      # Standard row format and metadata guide
+├── CONTRIBUTING.md                # Contributor workflow and inclusion standards
+├── LICENSE                        # MIT License
+└── README.md                      # Main API directory, guides, and roadmap
 ```
 
-A CLI application, dependency file, or automated tester can be added
-later as a separate contribution.
+---
 
-------------------------------------------------------------------------
+## API Directory
 
-# 🌐 API Directory
+**53 unique APIs across 15 categories.**
 
-**53 APIs across 15 focused categories.**
+### Authentication Legend
 
-Authentication labels:
+- `🟢 No Key`: Public endpoint that works without registration or an API key for the example request.
+- `🟡 Free Key`: Requires registering for an API key or access token (a free tier is offered, subject to provider limits).
+- **Important:** Only simple `GET` endpoints without custom headers or keys can be opened directly in a browser bar. Endpoints marked `POST`, `POST (GraphQL)`, or requiring headers/keys must be called with `curl`, Python `requests`, or an API client, and placeholders like `YOUR_API_KEY` must be replaced with your own key.
 
-- 🟢 `No Key` : Public endpoint that does not require an API key for the
-  example request.
-- 🟡 `Free Key` : Requires registration or an API token. A free tier or
-  free access option is available, subject to provider conditions.
+---
 
-**Endpoint notes:** These are example endpoints, not a guarantee of
-current uptime. GET endpoints are shown where possible. APIs that
-require POST requests, request bodies, or special headers are
-identified. Providers can change availability, authentication, and rate
-limits.
+### 1. Anime & Manga
 
-## 🎌 1. Anime & Manga
+5 APIs currently listed.
 
-| \#  | API Name                                       | Auth      | Example Endpoint                                                  | Best Project Use Case    |
-|-----|------------------------------------------------|-----------|-------------------------------------------------------------------|--------------------------|
-| 01  | [Jikan API](https://docs.api.jikan.moe/)       | 🟢 No Key | `https://api.jikan.moe/v4/anime?q=naruto&limit=1`                 | Anime Search Bot         |
-| 02  | [Kitsu API](https://kitsu.docs.apiary.io/)     | 🟢 No Key | `https://kitsu.io/api/edge/anime?page%5Blimit%5D=5`               | Anime Database           |
-| 03  | [AniList GraphQL](https://docs.anilist.co/)    | 🟢 No Key | `https://graphql.anilist.co`                                      | Anime Recommendation App |
-| 04  | [MangaDex API](https://api.mangadex.org/docs/) | 🟢 No Key | `https://api.mangadex.org/manga?limit=5&includes%5B%5D=cover_art` | Manga Discovery Tool     |
-| 05  | [Nekos.best](https://nekos.best/)              | 🟢 No Key | `https://nekos.best/api/v2/neko`                                  | Anime Image Bot          |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Jikan API | 🟢 No Key | `GET` | `https://api.jikan.moe/v4/anime?q=naruto&limit=1` | [Official Docs](https://docs.api.jikan.moe/) | Anime search bot |
+| Kitsu API | 🟢 No Key | `GET` | `https://kitsu.io/api/edge/anime?page%5Blimit%5D=5` | [Official Docs](https://hummingbird-me.github.io/api-docs/) | Anime catalog viewer |
+| AniList GraphQL | 🟢 No Key | `POST (GraphQL)` | `https://graphql.anilist.co` | [Official Docs](https://docs.anilist.co/) | Anime recommendation app |
+| MangaDex API | 🟢 No Key | `GET` | `https://api.mangadex.org/manga?limit=5&includes%5B%5D=cover_art` | [Official Docs](https://api.mangadex.org/docs/) | Manga discovery tool |
+| Nekos.best | 🟢 No Key | `GET` | `https://nekos.best/api/v2/neko` | [Official Docs](https://nekos.best/) | Anime image fetcher |
 
-## 🎮 2. Gaming & Esports
+---
 
-| \#  | API Name                                                                       | Auth      | Example Endpoint                                          | Best Project Use Case        |
-|-----|--------------------------------------------------------------------------------|-----------|-----------------------------------------------------------|------------------------------|
-| 06  | [PokéAPI](https://pokeapi.co/docs/v2)                                          | 🟢 No Key | `https://pokeapi.co/api/v2/pokemon/pikachu`               | Pokémon Explorer             |
-| 07  | [FreeToGame](https://www.freetogame.com/api-doc)                               | 🟢 No Key | `https://www.freetogame.com/api/games`                    | Free PC Games Finder         |
-| 08  | [CheapShark](https://apidocs.cheapshark.com/)                                  | 🟢 No Key | `https://www.cheapshark.com/api/1.0/deals?storeID=1`      | Game Deals Tracker           |
-| 09  | [Chess.com Published Data](https://www.chess.com/news/view/published-data-api) | 🟢 No Key | `https://api.chess.com/pub/player/hikaru`                 | Chess Statistics Dashboard   |
-| 10  | [OpenDota](https://docs.opendota.com/)                                         | 🟢 No Key | `https://api.opendota.com/api/heroStats`                  | Dota 2 Statistics App        |
-| 51  | [TypeMatchup](https://www.typematchup.org/openapi.json)                        | 🟢 No Key | `https://www.typematchup.org/api/agent/search?q=garchomp` | Pokémon team type lookup CLI |
+### 2. Gaming & Esports
 
-## 💰 3. Cryptocurrency & Market Data
+6 APIs currently listed.
 
-| \#  | API Name                                                                                      | Auth        | Example Endpoint                                                              | Best Project Use Case                                                |
-|-----|-----------------------------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| 11  | [Binance API](https://developers.binance.com/docs/binance-spot-api-docs)                      | 🟢 No Key   | `https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT`                  | Crypto Price Tracker                                                 |
-| 12  | [CoinPaprika](https://docs.coinpaprika.com/)                                                  | 🟢 No Key   | `https://api.coinpaprika.com/v1/tickers/btc-bitcoin`                          | Crypto Market Dashboard                                              |
-| 14  | [CoinGecko](https://docs.coingecko.com/)                                                      | 🟡 Free Key | `https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd` | Cryptocurrency Portfolio Viewer                                      |
-| 52  | [TronixRent](https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0) | 🟢 No Key   | `https://tronix.rent/v1/dashboard`                                            | TRON Energy and Bandwidth cost comparison (free quotes, paid rental) |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| PokéAPI | 🟢 No Key | `GET` | `https://pokeapi.co/api/v2/pokemon/pikachu` | [Official Docs](https://pokeapi.co/) | Pokémon explorer |
+| FreeToGame | 🟢 No Key | `GET` | `https://www.freetogame.com/api/games` | [Official Docs](https://www.freetogame.com/api-doc) | Free PC games finder |
+| CheapShark | 🟢 No Key | `GET` | `https://www.cheapshark.com/api/1.0/deals?storeID=1` | [Official Docs](https://apidocs.cheapshark.com/) | Game deals tracker |
+| Chess.com Published Data | 🟢 No Key | `GET` | `https://api.chess.com/pub/player/hikaru` | [Official Docs](https://www.chess.com/news/view/published-data-api) | Chess stats dashboard |
+| OpenDota | 🟢 No Key | `GET` | `https://api.opendota.com/api/heroStats` | [Official Docs](https://docs.opendota.com/) | Dota 2 statistics app |
+| TypeMatchup | 🟢 No Key | `GET` | `https://www.typematchup.org/api/agent/search?q=garchomp` | [OpenAPI Spec](https://www.typematchup.org/openapi.json) | Pokémon type lookup CLI |
 
-## 💱 4. Currency & Stock Market Data
+---
 
-| \#  | API Name                                                    | Auth        | Example Endpoint                                                                         | Best Project Use Case  |
-|-----|-------------------------------------------------------------|-------------|------------------------------------------------------------------------------------------|------------------------|
-| 13  | [Frankfurter](https://frankfurter.dev/)                     | 🟢 No Key   | `https://api.frankfurter.dev/v2/rates?base=USD&quotes=PKR`                               | Currency Converter     |
-| 15  | [Alpha Vantage](https://www.alphavantage.co/documentation/) | 🟡 Free Key | `https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=YOUR_API_KEY` | Stock Market Dashboard |
+### 3. Cryptocurrency & Market Data
 
-## 🌦️ 5. Weather & Air Quality
+4 APIs currently listed.
 
-| \#  | API Name                                                                 | Auth      | Example Endpoint                                                                                                                       | Best Project Use Case |
-|-----|--------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 16  | [Open-Meteo Weather](https://open-meteo.com/en/docs)                     | 🟢 No Key | `https://api.open-meteo.com/v1/forecast?latitude=24.8607&longitude=67.0011&current=temperature_2m,relative_humidity_2m,wind_speed_10m` | Karachi Weather App   |
-| 17  | [Open-Meteo Air Quality](https://open-meteo.com/en/docs/air-quality-api) | 🟢 No Key | `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=24.8607&longitude=67.0011&current=pm10,pm2_5,us_aqi`                   | Air Quality Dashboard |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Binance API | 🟢 No Key | `GET` | `https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT` | [Official Docs](https://developers.binance.com/docs/binance-spot-api-docs) | Crypto price tracker |
+| CoinPaprika | 🟢 No Key | `GET` | `https://api.coinpaprika.com/v1/tickers/btc-bitcoin` | [Official Docs](https://docs.coinpaprika.com/) | Crypto market dashboard |
+| CoinGecko | 🟢 No Key (strict) / 🟡 Free Key | `GET` | `https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd` | [Official Docs](https://docs.coingecko.com/) | Crypto portfolio viewer |
+| TronixRent | 🟢 No Key (quotes only) | `GET` | `https://tronix.rent/v1/dashboard` | [Endpoint Notes](https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0) | TRON energy/bandwidth quotes |
 
-## 📍 6. Geolocation, IP & Country Data
+---
 
-| \#  | API Name                                                             | Auth      | Example Endpoint                                                                              | Best Project Use Case    |
-|-----|----------------------------------------------------------------------|-----------|-----------------------------------------------------------------------------------------------|--------------------------|
-| 18  | [Sunrise-Sunset](https://sunrise-sunset.org/api)                     | 🟢 No Key | `https://api.sunrise-sunset.org/json?lat=24.8607&lng=67.0011&formatted=0`                     | Sunrise & Sunset Tracker |
-| 19  | [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api) | 🟢 No Key | `https://geocoding-api.open-meteo.com/v1/search?name=Karachi&count=5&language=en&format=json` | Location Search Tool     |
-| 20  | [IPify](https://www.ipify.org/)                                      | 🟢 No Key | `https://api.ipify.org?format=json`                                                           | IP Information Utility   |
-| 30  | [REST Countries](https://restcountries.com/)                         | 🟢 No Key | `https://restcountries.com/v3.1/name/pakistan`                                                | Country Information App  |
+### 4. Currency & Stock Market Data
 
-## 🤖 7. AI, LLMs & Language
+2 APIs currently listed.
 
-| \#  | API Name                                                                  | Auth        | Example Endpoint                                                                                            | Best Project Use Case    |
-|-----|---------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------------------------------------------|--------------------------|
-| 21  | [Datamuse](https://www.datamuse.com/api/)                                 | 🟢 No Key   | `https://api.datamuse.com/words?rel_syn=happy`                                                              | Vocabulary Assistant     |
-| 22  | [Google Gemini](https://ai.google.dev/gemini-api/docs)                    | 🟡 Free Key | `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=YOUR_API_KEY` | AI Chatbot               |
-| 23  | [Groq Cloud](https://console.groq.com/docs/overview)                      | 🟡 Free Key | `https://api.groq.com/openai/v1/models`                                                                     | AI Assistant             |
-| 24  | [Hugging Face Inference](https://huggingface.co/docs/api-inference/index) | 🟡 Free Key | `https://router.huggingface.co/v1/chat/completions`                                                         | NLP Application          |
-| 25  | [OpenRouter](https://openrouter.ai/docs/quickstart)                       | 🟡 Free Key | `https://openrouter.ai/api/v1/models`                                                                       | Multi-Model AI Interface |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Frankfurter | 🟢 No Key | `GET` | `https://api.frankfurter.dev/v2/rates?base=USD&quotes=PKR` | [Official Docs](https://frankfurter.dev/) | Currency converter |
+| Alpha Vantage | 🟡 Free Key | `GET` | `https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=YOUR_API_KEY` | [Official Docs](https://www.alphavantage.co/documentation/) | Stock market dashboard |
 
-## 🛠️ 8. Developer Tools, Testing & QR Codes
+---
 
-| \#  | API Name                                                       | Auth      | Example Endpoint                                                           | Best Project Use Case   |
-|-----|----------------------------------------------------------------|-----------|----------------------------------------------------------------------------|-------------------------|
-| 26  | [GitHub REST API](https://docs.github.com/en/rest)             | 🟢 No Key | `https://api.github.com/users/Sufyan-m`                                    | GitHub Profile Analyzer |
-| 27  | [JSONPlaceholder](https://jsonplaceholder.typicode.com/guide/) | 🟢 No Key | `https://jsonplaceholder.typicode.com/posts/1`                             | REST API Practice       |
-| 28  | [HTTPBin](https://httpbin.org/)                                | 🟢 No Key | `https://httpbin.org/get`                                                  | HTTP Request Tester     |
-| 29  | [QR Server API](https://goqr.me/api/)                          | 🟢 No Key | `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=HelloWorld` | QR Code Generator       |
+### 5. Weather & Air Quality
 
-## 🎬 9. Movies & TV Shows
+2 APIs currently listed.
 
-| \#  | API Name                             | Auth        | Example Endpoint                                           | Best Project Use Case       |
-|-----|--------------------------------------|-------------|------------------------------------------------------------|-----------------------------|
-| 31  | [TVMaze](https://www.tvmaze.com/api) | 🟢 No Key   | `https://api.tvmaze.com/search/shows?q=breaking+bad`       | TV Series Explorer          |
-| 35  | [OMDb API](https://www.omdbapi.com/) | 🟡 Free Key | `https://www.omdbapi.com/?t=Inception&apikey=YOUR_API_KEY` | Movie Information Dashboard |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Open-Meteo Weather | 🟢 No Key (non-commercial) | `GET` | `https://api.open-meteo.com/v1/forecast?latitude=24.8607&longitude=67.0011&current=temperature_2m,relative_humidity_2m,wind_speed_10m` | [Official Docs](https://open-meteo.com/en/docs) | Local weather app |
+| Open-Meteo Air Quality | 🟢 No Key (non-commercial) | `GET` | `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=24.8607&longitude=67.0011&current=pm10,pm2_5,us_aqi` | [Official Docs](https://open-meteo.com/en/docs/air-quality-api) | Air quality dashboard |
 
-## 🎵 10. Music & Audio
+---
 
-| \#  | API Name                                                                                                             | Auth      | Example Endpoint                                                       | Best Project Use Case  |
-|-----|----------------------------------------------------------------------------------------------------------------------|-----------|------------------------------------------------------------------------|------------------------|
-| 32  | [MusicBrainz](https://musicbrainz.org/doc/MusicBrainz_API)                                                           | 🟢 No Key | `https://musicbrainz.org/ws/2/artist/?query=artist:radiohead&fmt=json` | Music Artist Explorer  |
-| 33  | [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/) | 🟢 No Key | `https://itunes.apple.com/search?term=linkin+park&entity=song&limit=5` | Music Search App       |
-| 34  | [TheAudioDB](https://www.theaudiodb.com/api_guide.php)                                                               | 🟢 No Key | `https://www.theaudiodb.com/api/v1/json/123/search.php?s=coldplay`     | Artist Information App |
+### 6. Geolocation, IP & Country Data
 
-## 📚 11. Books & Knowledge
+4 APIs currently listed.
 
-| \#  | API Name                                                    | Auth      | Example Endpoint                                                                  | Best Project Use Case |
-|-----|-------------------------------------------------------------|-----------|-----------------------------------------------------------------------------------|-----------------------|
-| 36  | [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/) | 🟢 No Key | `https://en.wikipedia.org/api/rest_v1/page/summary/Python_(programming_language)` | Wikipedia Search Tool |
-| 37  | [Open Library](https://openlibrary.org/developers/api)      | 🟢 No Key | `https://openlibrary.org/search.json?q=python`                                    | Book Finder           |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Sunrise-Sunset | 🟢 No Key | `GET` | `https://api.sunrise-sunset.org/json?lat=24.8607&lng=67.0011&formatted=0` | [Official Docs](https://sunrise-sunset.org/api) | Sunrise & sunset tracker |
+| Open-Meteo Geocoding | 🟢 No Key (non-commercial) | `GET` | `https://geocoding-api.open-meteo.com/v1/search?name=Karachi&count=5&language=en&format=json` | [Official Docs](https://open-meteo.com/en/docs/geocoding-api) | City & coordinate search |
+| IPify | 🟢 No Key | `GET` | `https://api.ipify.org?format=json` | [Official Docs](https://www.ipify.org/) | Public IP lookup utility |
+| REST Countries | 🟢 No Key | `GET` | `https://restcountries.com/v3.1/name/pakistan` | [Official Docs](https://restcountries.com/) | Country data explorer |
 
-## 🚀 12. Science, Space & Biodiversity
+---
 
-| \#  | API Name                                             | Auth        | Example Endpoint                                             | Best Project Use Case |
-|-----|------------------------------------------------------|-------------|--------------------------------------------------------------|-----------------------|
-| 38  | [SpaceX API](https://github.com/r-spacex/SpaceX-API) | 🟢 No Key   | `https://api.spacexdata.com/v4/launches/latest`              | Space Mission Tracker |
-| 39  | [GBIF API](https://techdocs.gbif.org/en/openapi/)    | 🟢 No Key   | `https://api.gbif.org/v1/species/match?name=Panthera+tigris` | Biodiversity Explorer |
-| 40  | [NASA Open APIs](https://api.nasa.gov/)              | 🟡 Free Key | `https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY`       | Astronomy Explorer    |
+### 7. AI, LLMs & Language
 
-## 🍎 13. Food & Nutrition
+5 APIs currently listed.
 
-| \#  | API Name                                                                     | Auth        | Example Endpoint                                                            | Best Project Use Case |
-|-----|------------------------------------------------------------------------------|-------------|-----------------------------------------------------------------------------|-----------------------|
-| 41  | [TheMealDB](https://www.themealdb.com/api.php)                               | 🟢 No Key   | `https://www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata`            | Recipe Finder         |
-| 42  | [Open Food Facts](https://openfoodfacts.github.io/openfoodfacts-server/api/) | 🟢 No Key   | `https://world.openfoodfacts.org/api/v2/product/737628064502.json`          | Food Product Explorer |
-| 43  | [Fruityvice](https://www.fruityvice.com/)                                    | 🟢 No Key   | `https://www.fruityvice.com/api/fruit/all`                                  | Fruit Information App |
-| 44  | [USDA FoodData Central](https://fdc.nal.usda.gov/api-guide.html)             | 🟡 Free Key | `https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY&query=apple` | Food Data Explorer    |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Datamuse | 🟢 No Key | `GET` | `https://api.datamuse.com/words?rel_syn=happy` | [Official Docs](https://www.datamuse.com/api/) | Vocabulary & word-finding tool |
+| Google Gemini | 🟡 Free Key | `POST` | `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent` | [Official Docs](https://ai.google.dev/gemini-api/docs) | AI chatbot & assistant |
+| Groq Cloud | 🟡 Free Key | `GET` / `POST` | `https://api.groq.com/openai/v1/models` | [Official Docs](https://console.groq.com/docs/overview) | Fast LLM inference app |
+| Hugging Face Inference | 🟡 Free Key | `POST` | `https://router.huggingface.co/v1/chat/completions` | [Official Docs](https://huggingface.co/docs/inference-providers/index) | Multi-provider NLP app |
+| OpenRouter | 🟡 Free Key (catalog public) | `GET` / `POST` | `https://openrouter.ai/api/v1/models` | [Official Docs](https://openrouter.ai/docs/quickstart) | Multi-model AI router |
 
-## 🏃 14. Health & Fitness Information
+---
 
-| \#  | API Name                                                | Auth        | Example Endpoint                                          | Best Project Use Case              |
-|-----|---------------------------------------------------------|-------------|-----------------------------------------------------------|------------------------------------|
-| 45  | [wger Workout Manager](https://wger.de/en/software/api) | 🟢 No Key\* | `https://wger.de/api/v2/exerciseinfo/?language=2&limit=5` | Exercise Information App           |
-| 53  | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | 🟢 No Key   | `https://healthvietnam.com/api/search.json?q=diabetes`    | Clinical & Nutrition Knowledge API |
+### 8. Developer Tools, Testing & QR Codes
 
-## 🎯 15. Fun, Trivia & Animals
+4 APIs currently listed.
 
-| \#  | API Name                                             | Auth        | Example Endpoint                                      | Best Project Use Case    |
-|-----|------------------------------------------------------|-------------|-------------------------------------------------------|--------------------------|
-| 46  | [Open Trivia DB](https://opentdb.com/api_config.php) | 🟢 No Key   | `https://opentdb.com/api.php?amount=10&type=multiple` | Quiz Application         |
-| 47  | [JokeAPI](https://jokeapi.dev/)                      | 🟢 No Key   | `https://v2.jokeapi.dev/joke/Programming?type=single` | Developer Joke Generator |
-| 48  | [Advice Slip](https://api.adviceslip.com/)           | 🟢 No Key   | `https://api.adviceslip.com/advice`                   | Random Advice Bot        |
-| 49  | [Dog CEO API](https://dog.ceo/dog-api/)              | 🟢 No Key   | `https://dog.ceo/api/breeds/image/random`             | Dog Image Generator      |
-| 50  | [TheCatAPI](https://thecatapi.com/)                  | 🟡 Free Key | `https://api.thecatapi.com/v1/images/search`          | Cat Image Explorer       |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| GitHub REST API | 🟢 No Key (token for higher limits) | `GET` | `https://api.github.com/users/Sufyan-m` | [Official Docs](https://docs.github.com/en/rest) | GitHub profile analyzer |
+| JSONPlaceholder | 🟢 No Key | `GET` | `https://jsonplaceholder.typicode.com/posts/1` | [Official Docs](https://jsonplaceholder.typicode.com/guide/) | REST client practice |
+| HTTPBin | 🟢 No Key | `GET` | `https://httpbin.org/get` | [Official Docs](https://httpbin.org/) | HTTP header & request tester |
+| QR Server API | 🟢 No Key | `GET` | `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=HelloWorld` | [Official Docs](https://goqr.me/api/) | QR code generator |
 
-### Provider Notes
+---
 
-**AniList:** Its GraphQL endpoint requires a POST request containing a
-GraphQL query. The URL alone is not a complete test request.
+### 9. Movies & TV Shows
 
-*Financial data may be delayed or subject to free-tier restrictions.*
+2 APIs currently listed.
 
-*AI providers require account credentials for authenticated inference.
-Free models, quotas, and availability vary. Some endpoints only list
-models without authentication, while generation requests require a key
-and a suitable request body.*
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| TVMaze | 🟢 No Key | `GET` | `https://api.tvmaze.com/search/shows?q=breaking+bad` | [Official Docs](https://www.tvmaze.com/api) | TV series search tool |
+| OMDb API | 🟡 Free Key | `GET` | `https://www.omdbapi.com/?t=Inception&apikey=YOUR_API_KEY` | [Official Docs](https://www.omdbapi.com/) | Movie metadata dashboard |
 
-*MusicBrainz requests should include an identifiable User-Agent and
-respect its rate limits. TheAudioDB's public test key may have
-restricted access. OMDb requires a registered key.*
+---
 
-*NASA's DEMO_KEY is intended for limited demonstration use. Obtain your
-own key for regular development.*
+### 10. Music & Audio
 
-*Check the provider's current API authentication and access requirements
-before relying on anonymous access. Food and exercise data are
-informational, not personalized medical or fitness advice.*
+3 APIs currently listed.
 
-------------------------------------------------------------------------
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| MusicBrainz | 🟢 No Key (`User-Agent` required) | `GET` | `https://musicbrainz.org/ws/2/artist/?query=artist:radiohead&fmt=json` | [Official Docs](https://musicbrainz.org/doc/MusicBrainz_API) | Music metadata explorer |
+| iTunes Search API | 🟢 No Key | `GET` | `https://itunes.apple.com/search?term=linkin+park&entity=song&limit=5` | [Official Docs](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/) | Music & album search app |
+| TheAudioDB | 🟡 Public Test Key / Free Tier | `GET` | `https://www.theaudiodb.com/api/v1/json/123/search.php?s=coldplay` | [Official Docs](https://www.theaudiodb.com/free_music_api) | Artist bio & discography app |
 
-## 📈 Category Growth Roadmap
+---
 
-The goal is to expand each category to **at least 15 useful APIs**, 
-prioritizing genuinely free access, no-key endpoints, and reliable 
-documentation wherever possible.
+### 11. Books & Knowledge
 
-Categories can grow beyond 15 APIs as more useful options are discovered. 
-The collection will also expand with new categories over time, while 
-preserving existing entries and maintaining quality.
-## API Expansion Plan
+2 APIs currently listed.
 
-| Category | Current APIs | Target | Room to Add |
-|:---|---:|---:|---:|
-| 1. Anime & Manga | 5 | 15+ | 10 or more |
-| 2. Gaming & Esports | 6 | 15+ | 9 or more |
-| 3. Cryptocurrency & Market Data | 4 | 15+ | 11 or more |
-| 4. Currency & Stock Market Data | 2 | 15+ | 13 or more |
-| 5. Weather & Air Quality | 2 | 15+ | 13 or more |
-| 6. Geolocation, IP & Country Data | 4 | 15+ | 11 or more |
-| 7. AI, LLMs & Language | 5 | 15+ | 10 or more |
-| 8. Developer Tools, Testing & QR Codes | 4 | 15+ | 11 or more |
-| 9. Movies & TV Shows | 2 | 15+ | 13 or more |
-| 10. Music & Audio | 3 | 15+ | 12 or more |
-| 11. Books & Knowledge | 2 | 15+ | 13 or more |
-| 12. Science, Space & Biodiversity | 3 | 15+ | 12 or more |
-| 13. Food & Nutrition | 4 | 15+ | 11 or more |
-| 14. Health & Fitness Information | 2 | 15+ | 13 or more |
-| 15. Fun, Trivia & Animals | 5 | 15+ | 10 or more |
-| **Total** | **53** | **225+** | **172 or more** |
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Wikipedia REST API | 🟢 No Key | `GET` | `https://en.wikipedia.org/api/rest_v1/page/summary/Python_(programming_language)` | [Official Docs](https://en.wikipedia.org/api/rest_v1/) | Topic summary tool |
+| Open Library | 🟢 No Key | `GET` | `https://openlibrary.org/search.json?q=python` | [Official Docs](https://openlibrary.org/developers/api) | Book search utility |
 
-### Expansion Roadmap
+---
 
-- **Current:** 53 APIs across 15 categories.
-- **Initial Target:** 225+ APIs (15 APIs per category).
-- **Future Expansion:** 20+ categories, eventually growing to 30+ categories.
-- **No Fixed Maximum:** Categories can contain more than 15 APIs.
+### 12. Science, Space & Biodiversity
 
-> **Note:** 15 APIs is the minimum target per category, not a maximum. New APIs should be free to use, preferably require no API key, and provide useful functionality. Existing entries should be preserved.
+3 APIs currently listed.
 
-**Contribution priority:** When adding an API, prefer:
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| SpaceX API | 🟢 No Key *(Archived / Unreliable)* | `GET` | `https://api.spacexdata.com/v4/launches/latest` | [GitHub Repo](https://github.com/r-spacex/SpaceX-API) | Historical launch reference |
+| GBIF API | 🟢 No Key | `GET` | `https://api.gbif.org/v1/species/match?name=Panthera+tigris` | [Official Docs](https://techdocs.gbif.org/en/openapi/) | Species & biodiversity lookup |
+| NASA Open APIs | 🟡 Free Key (`DEMO_KEY` limited) | `GET` | `https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY` | [Official Docs](https://api.nasa.gov/) | Astronomy picture explorer |
 
-1.  No-key APIs with useful public endpoints.
-2.  APIs with a genuinely usable free tier.
-3.  Clear official documentation and HTTPS endpoints.
-4.  Stable examples that can be tested without sharing private
-    credentials.
+---
 
-Do not add an API just to fill a number. Quality, documentation, and
-honest authentication notes come first.
+### 13. Food & Nutrition
 
-------------------------------------------------------------------------
+4 APIs currently listed.
 
-## 🔐 Authentication Guide
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| TheMealDB | 🟢 No Key (test key `1`) | `GET` | `https://www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata` | [Official Docs](https://www.themealdb.com/api.php) | Recipe finder |
+| Open Food Facts | 🟢 No Key | `GET` | `https://world.openfoodfacts.org/api/v2/product/737628064502.json` | [Official Docs](https://openfoodfacts.github.io/openfoodfacts-server/api/) | Barcode & nutrition lookup |
+| Fruityvice | 🟢 No Key | `GET` | `https://www.fruityvice.com/api/fruit/all` | [Official Docs](https://www.fruityvice.com/) | Fruit nutrition explorer |
+| USDA FoodData Central | 🟡 Free Key (`DEMO_KEY` limited) | `GET` | `https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY&query=apple` | [Official Docs](https://fdc.nal.usda.gov/api-guide.html) | Food nutrient database |
 
-### 🟢 No Key Required
+---
 
-Example request:
+### 14. Health & Fitness Information
 
-``` python
+2 APIs currently listed.
+
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| wger Workout Manager | 🟢 No Key (public) / 🟡 Free Token (user data) | `GET` | `https://wger.de/api/v2/exerciseinfo/?language=2&limit=5` | [Official Docs](https://wger.de/en/software/api) | Exercise reference app |
+| Health Vietnam | 🟢 No Key *(Cloudflare-gated)* | `GET` | `https://healthvietnam.com/api/search.json?q=diabetes` | [Official Docs](https://healthvietnam.com/en/ai-agent) | Health knowledge lookup |
+
+---
+
+### 15. Fun, Trivia & Animals
+
+5 APIs currently listed.
+
+| API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
+|---|---|---|---|---|---|
+| Open Trivia DB | 🟢 No Key | `GET` | `https://opentdb.com/api.php?amount=10&type=multiple` | [Official Docs](https://opentdb.com/api_config.php) | Quiz game generator |
+| JokeAPI | 🟢 No Key | `GET` | `https://v2.jokeapi.dev/joke/Programming?type=single` | [Official Docs](https://jokeapi.dev/) | Developer joke bot |
+| Advice Slip | 🟢 No Key | `GET` | `https://api.adviceslip.com/advice` | [Official Docs](https://api.adviceslip.com/) | Random advice utility |
+| Dog CEO API | 🟢 No Key | `GET` | `https://dog.ceo/api/breeds/image/random` | [Official Docs](https://dog.ceo/dog-api/) | Random dog image fetcher |
+| TheCatAPI | 🟡 Free Key (1 random image without key) | `GET` | `https://api.thecatapi.com/v1/images/search` | [Official Docs](https://thecatapi.com/) | Cat breed & image explorer |
+
+---
+
+### Provider & Endpoint Notes
+
+Important details observed during documentation and endpoint checks:
+
+- **AniList GraphQL:** Requires a `POST` request with `Content-Type: application/json` and a JSON body like `{"query": "{ Media(id: 1, type: ANIME) { title { romaji } } }"}`. Opening the URL with `GET` returns `404`.
+- **AI / LLM Providers:**
+  - **Google Gemini:** `:generateContent` is a `POST` endpoint requiring a JSON `contents` payload and your API key via the `x-goog-api-key` header (or `?key=YOUR_API_KEY`). Calling it with `GET` returns `404`.
+  - **Groq Cloud:** Requires `Authorization: Bearer YOUR_GROQ_API_KEY` even on `GET /openai/v1/models` (calling without a key returns `401`). Chat completions use `POST https://api.groq.com/openai/v1/chat/completions`.
+  - **Hugging Face Inference:** `https://router.huggingface.co/v1/chat/completions` requires `POST`, an `Authorization: Bearer YOUR_HF_TOKEN` header, and an OpenAI-compatible JSON payload (`model`, `messages`).
+  - **OpenRouter:** `GET https://openrouter.ai/api/v1/models` returns the public model list without a key, while inference (`POST https://openrouter.ai/api/v1/chat/completions`) requires `Authorization: Bearer YOUR_OPENROUTER_API_KEY` and a JSON body.
+- **Cryptocurrency & Market Data:**
+  - **CoinGecko:** Unauthenticated `GET` requests work for quick tests (~5 calls/min IP-shared cap), while a free Demo API key (`x-cg-demo-api-key` header) increases limits to 100 calls/min and 10,000 calls/month.
+  - **TronixRent:** `GET /v1/dashboard` returns public pricing quotes without authentication; creating actual energy/bandwidth rental orders is a paid operation.
+  - **Alpha Vantage & OMDb:** Replace `YOUR_API_KEY` with a free registered key; free tiers enforce daily/minute caps and stock data may be delayed.
+- **Music, Knowledge & Developer Utilities:**
+  - **MusicBrainz:** Enforces a strict rate limit (1 request/second) and requires an identifiable `User-Agent` header (e.g., `MyApp/1.0 (contact@example.com)`). Busy periods or missing headers can trigger `503`.
+  - **Wikipedia REST API:** Wikimedia policies ask for a descriptive `User-Agent` header in automated scripts.
+  - **TheAudioDB & TheMealDB:** Path keys `123` (TheAudioDB) and `1` (TheMealDB) are restricted public test keys intended for development and experimentation.
+  - **GitHub REST API:** Unauthenticated requests are capped at 60 requests/hour per IP; passing a personal token raises the limit to 5,000/hour.
+  - **QR Server API:** Returns raw PNG image bytes (`image/png`), not JSON — save `response.content` instead of calling `.json()`.
+- **Science, Health & Rate-Limited Endpoints:**
+  - **NASA Open APIs & USDA FoodData Central:** `DEMO_KEY` has strict IP rate limits (`api.nasa.gov` returned `503` intermittently during verification; `fdc.nal.usda.gov` docs blocked automated bot user-agents with `403`, while the `api.nal.usda.gov` endpoint succeeded). Register for your own free key for regular apps.
+  - **wger Workout Manager:** Public reference endpoints such as `/api/v2/exerciseinfo/` require no authentication, whereas user-specific routines and logs require JWT (`Bearer`) or `Token` authentication.
+  - **TheCatAPI:** Returns a single random cat image without a key; a free `x-api-key` header is needed for breed filters, pagination, and up to 10,000 monthly requests.
+  - **SpaceX API:** Preserved for reference, but the upstream `r-spacex/SpaceX-API` repository is archived (read-only) and `api.spacexdata.com` timed out during verification. Verify live availability before depending on it.
+  - **Health Vietnam:** Preserved for reference, but automated HTTP clients received a Cloudflare `403` challenge during verification. Requires further verification for headless/scripted access.
+  - **Open-Meteo:** Free access without a key is intended for non-commercial use; check their terms for commercial deployments.
+  - **Health, nutrition, and exercise APIs** provide general informational data only, not medical or clinical advice.
+
+---
+
+## Authentication and API Usage Guide
+
+### 1. No API Key (`GET`)
+
+```python
 import requests
 
 url = "https://pokeapi.co/api/v2/pokemon/pikachu"
-
 response = requests.get(url, timeout=10)
 response.raise_for_status()
 
 pokemon = response.json()
-
-print(pokemon["name"])
-print(pokemon["height"])
+print(pokemon["name"], pokemon["height"])
 ```
 
-### 🟡 Free API Key Required
+### 2. Free API Key via Query Parameter (`os.getenv`)
 
-Example request (replace the key with your own):
+Never hardcode your personal API key into code you push to GitHub. Store it in an environment variable:
 
-``` python
-import requests
+```python
 import os
+import requests
 
 api_key = os.getenv("ALPHA_VANTAGE_API_KEY")
-
 if not api_key:
     raise RuntimeError("Set the ALPHA_VANTAGE_API_KEY environment variable first.")
 
 url = "https://www.alphavantage.co/query"
-
 params = {
     "function": "GLOBAL_QUOTE",
     "symbol": "IBM",
-    "apikey": api_key
+    "apikey": api_key,
 }
 
 response = requests.get(url, params=params, timeout=10)
 response.raise_for_status()
-
 print(response.json())
 ```
 
-### Important
+### 3. Header-Based Authentication (`POST` JSON)
 
-A free API key does not necessarily mean unlimited requests.
+APIs like Google Gemini, Groq, Hugging Face, and OpenRouter expect credentials in HTTP headers and a JSON request body:
 
-Always check:
+```python
+import os
+import requests
 
-- Free-tier request limits.
-- Authentication requirements.
-- Usage restrictions.
-- Commercial usage policies.
-- Rate limits.
-- Attribution requirements.
+api_key = os.getenv("GEMINI_API_KEY")
+if not api_key:
+    raise RuntimeError("Set the GEMINI_API_KEY environment variable first.")
 
-------------------------------------------------------------------------
+url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+headers = {
+    "Content-Type": "application/json",
+    "x-goog-api-key": api_key,
+}
+payload = {
+    "contents": [{"parts": [{"text": "Explain HTTP status 429 in one sentence."}]}]
+}
 
-## 🔒 Security Best Practices
-
-**Never commit private API keys to GitHub.**
-
-Use these practices:
-
-1.  Store credentials in environment variables.
-2.  Use `.env` for local development.
-3.  Add `.env` to `.gitignore`.
-4.  Never hardcode private credentials into public source files.
-5.  Rotate a key immediately if it is accidentally exposed.
-
-### Example `.env`
-
-``` env
-ALPHA_VANTAGE_API_KEY=your_actual_api_key
-GEMINI_API_KEY=your_actual_api_key
+response = requests.post(url, headers=headers, json=payload, timeout=15)
+response.raise_for_status()
+print(response.json())
 ```
 
-### Example `.gitignore`
+### 4. GraphQL Request (`POST`)
 
-``` gitignore
+```python
+import requests
+
+url = "https://graphql.anilist.co"
+query = """
+query ($search: String) {
+  Media(search: $search, type: ANIME) {
+    title { romaji }
+    episodes
+  }
+}
+"""
+
+response = requests.post(
+    url,
+    json={"query": query, "variables": {"search": "Death Note"}},
+    timeout=10,
+)
+response.raise_for_status()
+print(response.json())
+```
+
+### Free-Tier & Security Reminders
+
+- A free key does not mean unlimited usage — always check requests-per-minute, monthly quotas, and commercial terms.
+- Keep keys in a local `.env` file and add `.env` to `.gitignore` before committing.
+- If a key is ever committed to a public repo, **revoke and rotate it immediately**.
+
+<details>
+<summary>Example <code>.env</code> and <code>.gitignore</code> templates</summary>
+
+```env
+# .env (keep local, never commit)
+ALPHA_VANTAGE_API_KEY=replace_with_your_key
+GEMINI_API_KEY=replace_with_your_key
+```
+
+```gitignore
 .env
 .venv/
 venv/
@@ -496,155 +512,145 @@ __pycache__/
 *.pyc
 ```
 
-------------------------------------------------------------------------
+</details>
 
-## 🧪 API Testing Recommendations
+---
 
-| Test           | What to Verify                                     |
-|----------------|----------------------------------------------------|
-| HTTP Status    | Does the request succeed?                          |
-| JSON Parsing   | Is the response valid JSON?                        |
-| Authentication | Is a token required?                               |
-| Rate Limits    | What is the request allowance?                     |
-| Timeout        | Does the request finish within a reasonable time?  |
-| Error Handling | What happens when the service fails?               |
-| Documentation  | Are the parameters and response fields documented? |
+## API Testing and Troubleshooting
 
-### Basic Error Handling
+> **Note:** This repository does not include an automated uptime checker or live monitoring dashboard. Use the patterns below when testing endpoints in your own scripts.
 
-``` python
+### Common HTTP & Request Issues
+
+| Symptom / Status | Likely Cause | What to Check |
+|---|---|---|
+| `400 Bad Request` | Missing parameter or malformed JSON body | Check required query params and payload schema in the docs. |
+| `401 Unauthorized` | Missing, expired, or invalid API key/token | Verify environment variable name and header format (`Bearer` vs `x-api-key`). |
+| `403 Forbidden` | Insufficient permissions, missing `User-Agent`, or WAF/Cloudflare block | Add an identifiable `User-Agent` header or inspect provider access rules. |
+| `404 Not Found` | Wrong path or using `GET` on a `POST`-only endpoint | Confirm HTTP method (`POST` for GraphQL/Gemini/HF) and URL spelling. |
+| `429 Too Many Requests` | Rate limit or free-tier quota exceeded | Slow down polling, cache responses, or use a free registered key. |
+| `500` / `503` Server Error | Provider outage or server throttling (e.g., MusicBrainz busy) | Retry with backoff later; check provider status. |
+| `Timeout` / `ConnectionError` | Slow server, archived endpoint, or IPv6/DNS issues | Set `timeout=10`, verify internet access, or check if the API is still active. |
+| `ValueError` / `JSONDecodeError` | Endpoint returned HTML, plain text, or image bytes instead of JSON | Inspect `response.headers.get("Content-Type")` before calling `.json()`. |
+
+### Reusable Python Error-Handling Template
+
+```python
 import requests
 
 url = "https://api.jikan.moe/v4/anime/1"
+headers = {"User-Agent": "MyLearningApp/1.0"}
 
 try:
-    response = requests.get(url, timeout=10)
+    response = requests.get(url, headers=headers, timeout=10)
     response.raise_for_status()
-
     data = response.json()
-
-    print(data)
+    print(data["data"]["title"])
 
 except requests.exceptions.Timeout:
-    print("The API request timed out.")
+    print("Request timed out — the API took too long to respond.")
 
-except requests.exceptions.HTTPError as error:
-    print(f"HTTP error: {error}")
+except requests.exceptions.HTTPError as err:
+    print(f"HTTP error {err.response.status_code}: {err.response.text[:150]}")
 
-except requests.exceptions.RequestException as error:
-    print(f"Request failed: {error}")
+except requests.exceptions.RequestException as err:
+    print(f"Network or connection error: {err}")
 
 except ValueError:
-    print("The API returned invalid JSON.")
+    print("Response was not valid JSON.")
 ```
 
-------------------------------------------------------------------------
+---
 
-## 💡 Project Ideas
+## Project Ideas
 
-| Difficulty   | Project                     | Suggested APIs        |
-|--------------|-----------------------------|-----------------------|
-| Beginner     | Random Joke Generator       | JokeAPI               |
-| Beginner     | Anime Search Tool           | Jikan                 |
-| Beginner     | Pokémon Information CLI     | PokéAPI               |
-| Beginner     | Currency Converter          | Frankfurter           |
-| Beginner     | Country Explorer            | REST Countries        |
-| Beginner     | Recipe Finder               | TheMealDB             |
-| Intermediate | Karachi Weather Dashboard   | Open-Meteo            |
-| Intermediate | Crypto Tracker in PKR       | Binance + Frankfurter |
-| Intermediate | Free PC Games Finder        | FreeToGame            |
-| Intermediate | GitHub Profile Analyzer     | GitHub REST           |
-| Intermediate | Movie Discovery Application | OMDb + TVMaze         |
-| Intermediate | Discord Information Bot     | Multiple APIs         |
-| Advanced     | Multi-API Automation System | Multiple APIs         |
-| Advanced     | AI-Powered Assistant        | Gemini / Groq         |
-| Advanced     | Personal Data Dashboard     | Multiple APIs         |
+These are learning project ideas you can build using APIs from this catalog (they are **not** included as pre-built apps in this repository):
 
-------------------------------------------------------------------------
+| Difficulty | Project Idea | APIs to Combine |
+|---|---|---|
+| Beginner | **Developer Joke & Advice CLI** | JokeAPI + Advice Slip |
+| Beginner | **Anime Search Tool** | Jikan API or AniList GraphQL |
+| Beginner | **Pokémon Stats & Type Lookup** | PokéAPI + TypeMatchup |
+| Beginner | **Currency Converter** | Frankfurter |
+| Beginner | **Country Fact Sheet** | REST Countries |
+| Beginner | **Recipe Finder** | TheMealDB |
+| Intermediate | **Karachi Weather & Air Quality Dashboard** | Open-Meteo Geocoding + Weather + Air Quality |
+| Intermediate | **Crypto Price Tracker in PKR** | Binance API + Frankfurter |
+| Intermediate | **Free PC Games & Deals Finder** | FreeToGame + CheapShark |
+| Intermediate | **GitHub Profile Analyzer** | GitHub REST API + QR Server API |
+| Intermediate | **Movie & Series Discovery App** | TVMaze + OMDb API |
+| Intermediate | **Book & Summary Explorer** | Open Library + Wikipedia REST API |
+| Advanced | **Multi-API Daily Briefing Bot** | Open-Meteo + Frankfurter + JokeAPI |
+| Advanced | **AI Study / Research Assistant** | Google Gemini or Groq Cloud + Wikipedia REST API |
+| Advanced | **Nutrition & Recipe Planner** | Open Food Facts + USDA FoodData Central + TheMealDB |
 
-## 🤝 Contributing
+---
 
-### What Can You Contribute?
+## Expansion Roadmap
 
-- Add new public APIs.
-- Report unavailable endpoints.
-- Correct documentation links.
-- Update authentication requirements.
-- Improve Python examples.
-- Suggest new project ideas.
-- Improve the API directory structure and documentation.
-- Fix bugs and documentation issues.
+The initial expansion milestone is **at least 15 useful APIs in every existing category** (`15 × 15 = 225+ APIs`). Over time, the directory aims to grow into **20–30+ categories** (for example: Maps & Transit, Government & Open Data, News & Journalism, Sports, Cybersecurity, Finance, and Design/Media) with no fixed maximum per category.
 
-### Contribution Workflow
+| Category | Current APIs | Target | Remaining |
+|:---|---:|---:|---:|
+| 1. Anime & Manga | 5 | 15+ | 10 |
+| 2. Gaming & Esports | 6 | 15+ | 9 |
+| 3. Cryptocurrency & Market Data | 4 | 15+ | 11 |
+| 4. Currency & Stock Market Data | 2 | 15+ | 13 |
+| 5. Weather & Air Quality | 2 | 15+ | 13 |
+| 6. Geolocation, IP & Country Data | 4 | 15+ | 11 |
+| 7. AI, LLMs & Language | 5 | 15+ | 10 |
+| 8. Developer Tools, Testing & QR Codes | 4 | 15+ | 11 |
+| 9. Movies & TV Shows | 2 | 15+ | 13 |
+| 10. Music & Audio | 3 | 15+ | 12 |
+| 11. Books & Knowledge | 2 | 15+ | 13 |
+| 12. Science, Space & Biodiversity | 3 | 15+ | 12 |
+| 13. Food & Nutrition | 4 | 15+ | 11 |
+| 14. Health & Fitness Information | 2 | 15+ | 13 |
+| 15. Fun, Trivia & Animals | 5 | 15+ | 10 |
+| **Total** | **53** | **225+** | **172** |
 
-**1. Fork the repository**
+### Curation Priorities
 
-**2. Clone your fork**
+1. **No-key public endpoints** where genuinely available.
+2. **Usable free tiers** with honest rate-limit and credential notes.
+3. **Working HTTPS endpoints** and accessible official documentation.
+4. **Quality over volume** — never add broken, duplicate, or paywalled-only APIs just to inflate numbers.
 
-``` bash
-git clone https://github.com/YOUR_USERNAME/free-public-apis-hub.git
-```
+---
 
-**3. Enter the project**
+## Future Features and Roadmap
 
-``` bash
-cd free-public-apis-hub
-```
+The items below are **planned ideas under consideration** for future iterations — none of them exist in the repository yet:
 
-**4. Create a feature branch**
+- **Interactive Python CLI Explorer:** Browse categories and run safe `GET` previews from the terminal.
+- **Catalog Validation Script:** Lightweight check to verify Markdown links, duplicate URLs, and category counts.
+- **Per-Category Python Snippets:** Short runnable examples showing how to parse real fields from popular APIs.
+- **New Categories:** Expanding beyond the initial 15 categories toward 20–30+ developer ecosystems.
 
-``` bash
-git checkout -b feature/add-new-api
-```
+---
 
-**5. Make your changes**
+## Contributing
 
-Add the API in the relevant category and follow the table format.
+Contributions from beginners and experienced developers are welcome — whether you are adding a new API, fixing a broken documentation link, updating authentication notes, or improving an example.
 
-**6. Commit your changes**
+### Quick Steps
 
-``` bash
-git add .
-git commit -m "Add new public API"
-```
+1. Fork the repository and clone your fork.
+2. Create a branch (`git checkout -b feat/add-api-name`).
+3. Use [docs/API_ENTRY_TEMPLATE.md](docs/API_ENTRY_TEMPLATE.md) to format your entry.
+4. Follow the verification checklist in [CONTRIBUTING.md](CONTRIBUTING.md).
+5. Commit, push, and open a Pull Request using [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md).
 
-**7. Push your branch**
+---
 
-``` bash
-git push origin feature/add-new-api
-```
+## License
 
-**8. Open a Pull Request**
+Released under the **MIT License**. See [LICENSE](LICENSE) for the full text.
 
-Describe the API and include any authentication or usage limits.
-
-### API Submission Guidelines
-
-Check each API before submitting it:
-
-- The service has official documentation.
-- The endpoint uses HTTPS.
-- The example request is valid.
-- Authentication requirements are accurate.
-- Free-tier restrictions are disclosed.
-- The API is relevant to developers.
-- The entry is not already listed.
-
-------------------------------------------------------------------------
-
-## 📜 License
-
-Released under the MIT License. See [LICENSE](LICENSE) for details.
-
-------------------------------------------------------------------------
+---
 
 <div align="center">
 
-## 🌐 Public API Library
-
-Created and maintained by **[@Sufyan-m](https://github.com/Sufyan-m)**
-
-[GitHub Profile](https://github.com/Sufyan-m) ·
-[Repository](https://github.com/Sufyan-m/free-public-apis-hub)
+Maintained by **[@Sufyan-m](https://github.com/Sufyan-m)** · [Repository](https://github.com/Sufyan-m/free-public-apis-hub)
 
 </div>
