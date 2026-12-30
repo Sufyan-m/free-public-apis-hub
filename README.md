@@ -6,7 +6,7 @@
 
 A curated, documentation-first directory of public APIs for developers, students, and builders — organized by category with official documentation links, copy-ready endpoints, honest authentication notes, and beginner-friendly Python examples.
 
-[![APIs](https://img.shields.io/badge/APIs-53-2ea44f?style=flat-square)](#api-directory)
+[![APIs](https://img.shields.io/badge/APIs-54-2ea44f?style=flat-square)](#api-directory)
 [![Categories](https://img.shields.io/badge/Categories-15-0969da?style=flat-square)](#expansion-roadmap)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](#quick-start)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
@@ -40,7 +40,7 @@ Many API lists label everything as "free" without telling you that an endpoint a
 
 | Capability | Details |
 |---|---|
-| **Categorized API Catalog** | 53 unique APIs organized across 15 focused categories. |
+| **Categorized API Catalog** | 54 unique APIs organized across 15 focused categories. |
 | **Honest Authentication Labels** | Clearly separates no-key endpoints, limited public demos, and free-key tiers. |
 | **Copy-Ready Endpoints & Methods** | Inline URLs paired with exact HTTP methods (`GET`, `POST`, `POST (GraphQL)`). |
 | **Official Documentation Links** | Direct links to provider docs and API guides. |
@@ -171,7 +171,7 @@ free-public-apis-hub/
 
 ## API Directory
 
-**53 unique APIs across 15 categories.**
+**54 unique APIs across 15 categories.**
 
 ### Authentication Legend
 
@@ -212,11 +212,12 @@ free-public-apis-hub/
 
 ### 3. Cryptocurrency & Market Data
 
-4 APIs currently listed.
+5 APIs currently listed.
 
 | API Name | Authentication | Method | Example Endpoint | Documentation | Use Case |
 |---|---|---|---|---|---|
 | Binance API | 🟢 No Key | `GET` | `https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT` | [Official Docs](https://developers.binance.com/docs/binance-spot-api-docs) | Crypto price tracker |
+| Bitpont | 🟢 No Key (public reads) | `GET` | `https://www.bitpont.com/api/v1/read/options.contracts?currency=ETH&limit=3` | [Official Docs](https://www.bitpont.com/developers/api-reference/) | ETH options expiry calendar |
 | CoinPaprika | 🟢 No Key | `GET` | `https://api.coinpaprika.com/v1/tickers/btc-bitcoin` | [Official Docs](https://docs.coinpaprika.com/) | Crypto market dashboard |
 | CoinGecko | 🟢 No Key (strict) / 🟡 Free Key | `GET` | `https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd` | [Official Docs](https://docs.coingecko.com/) | Crypto portfolio viewer |
 | TronixRent | 🟢 No Key (quotes only) | `GET` | `https://tronix.rent/v1/dashboard` | [Endpoint Notes](https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0) | TRON energy/bandwidth quotes |
@@ -380,6 +381,7 @@ Important details observed during documentation and endpoint checks:
   - **Hugging Face Inference:** `https://router.huggingface.co/v1/chat/completions` requires `POST`, an `Authorization: Bearer YOUR_HF_TOKEN` header, and an OpenAI-compatible JSON payload (`model`, `messages`).
   - **OpenRouter:** `GET https://openrouter.ai/api/v1/models` returns the public model list without a key, while inference (`POST https://openrouter.ai/api/v1/chat/completions`) requires `Authorization: Bearer YOUR_OPENROUTER_API_KEY` and a JSON body.
 - **Cryptocurrency & Market Data:**
+  - **Bitpont:** Read `option_details.expiry` in each `data.items` entry as Unix seconds. Use `data.nextPage` as the next `page` when present. The free tier allows 30 request units per minute per IP, subject to shared limits.
   - **CoinGecko:** Unauthenticated `GET` requests work for quick tests (~5 calls/min IP-shared cap), while a free Demo API key (`x-cg-demo-api-key` header) increases limits to 100 calls/min and 10,000 calls/month.
   - **TronixRent:** `GET /v1/dashboard` returns public pricing quotes without authentication; creating actual energy/bandwidth rental orders is a paid operation.
   - **Alpha Vantage & OMDb:** Replace `YOUR_API_KEY` with a free registered key; free tiers enforce daily/minute caps and stock data may be delayed.
@@ -594,7 +596,7 @@ The initial expansion milestone is **at least 15 useful APIs in every existing c
 |:---|---:|---:|---:|
 | 1. Anime & Manga | 5 | 15+ | 10 |
 | 2. Gaming & Esports | 6 | 15+ | 9 |
-| 3. Cryptocurrency & Market Data | 4 | 15+ | 11 |
+| 3. Cryptocurrency & Market Data | 5 | 15+ | 10 |
 | 4. Currency & Stock Market Data | 2 | 15+ | 13 |
 | 5. Weather & Air Quality | 2 | 15+ | 13 |
 | 6. Geolocation, IP & Country Data | 4 | 15+ | 11 |
@@ -607,7 +609,7 @@ The initial expansion milestone is **at least 15 useful APIs in every existing c
 | 13. Food & Nutrition | 4 | 15+ | 11 |
 | 14. Health & Fitness Information | 2 | 15+ | 13 |
 | 15. Fun, Trivia & Animals | 5 | 15+ | 10 |
-| **Total** | **53** | **225+** | **172** |
+| **Total** | **54** | **225+** | **171** |
 
 ### Curation Priorities
 
