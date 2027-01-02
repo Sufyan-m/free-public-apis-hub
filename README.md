@@ -12,7 +12,7 @@ A curated, documentation-first directory of public APIs for developers, students
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
-[**Live Website**](https://sufyan-m.github.io/free-public-apis-hub/) ·
+[**Website (enable GitHub Pages first)**](https://sufyan-m.github.io/free-public-apis-hub/) ·
 [Explore the API Directory](#api-directory) · [Quick Start](#quick-start) · [Authentication Guide](#authentication-and-api-usage-guide) · [Expansion Roadmap](#expansion-roadmap) · [Contributing](#contributing)
 
 </div>
@@ -155,13 +155,25 @@ print(f"Title: {anime['title']} | Episodes: {anime['episodes']}")
 
 ---
 
+## Website Deployment
+
+The static website is in [`docs/`](docs/). To publish it, open the repository's **Settings → Pages**, choose **GitHub Actions** as the build source, and save. The `Deploy API directory to GitHub Pages` workflow will publish the site; if its first run already failed, rerun it from the **Actions** tab after enabling Pages.
+
+---
+
 ## Repository Structure
 
 ```text
 free-public-apis-hub/
 ├── .github/
+│   ├── workflows/
+│   │   └── pages.yml              # Deploy the static website to GitHub Pages
 │   └── PULL_REQUEST_TEMPLATE.md   # Checklist for API submissions and doc updates
 ├── docs/
+│   ├── apis.json                  # API catalog data for the website
+│   ├── app.js                     # Search, filters, and theme controls
+│   ├── index.html                 # Website page
+│   ├── styles.css                 # Website styles
 │   └── API_ENTRY_TEMPLATE.md      # Standard row format and metadata guide
 ├── CONTRIBUTING.md                # Contributor workflow and inclusion standards
 ├── LICENSE                        # MIT License
