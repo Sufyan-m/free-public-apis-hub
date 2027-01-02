@@ -18,43 +18,6 @@ const fallbackApis = [
   ["Open Library", "Books & Knowledge", "🟢 No Key", "Book search utility", "https://openlibrary.org/search.json?q=python", "https://openlibrary.org/developers/api"]
 ];
 
-function markdownLink(text) {
-  const match = text.match(/\[([^\]]+)\]\(([^)]+)\)/);
-  return match ? { label: match[1], url: match[2] } : { label: "Docs", url: "#" };
-}
-
-function splitMarkdownRow(row) {
-  return row.replace(/^\|/, "").replace(/\|$/, "").split("|").map(cell => cell.trim());
-}
-
-function parseReadme(markdown) {
-  const categories = [];
-  let category = "";
-
-  for (const line of markdown.split("\n")) {
-    const heading = line.match(/^### (\d+)\.\s+(.+)$/);
-    if (heading) category = heading[2].trim();
-
-    if (!line.startsWith("|") || line.includes("API Name") || /^\|\s*-+/.test(line)) continue;
-    if (!category) continue;
-
-    const cells = splitMarkdownRow(line);
-    if (cells.length < 6) continue;
-    const docs = markdownLink(cells[4]);
-
-    categories.push({
-      name: cells[0].replace(/\*\*/g, ""),
-      category,
-      auth: cells[1],
-      method: cells[2].replace(/`/g, ""),
-      endpoint: cells[3].replace(/`/g, ""),
-      docs: docs.url,
-      useCase: cells[5]
-    });
-  }
-  return categories;
-}
-
 function initials(name) {
   return name.split(/[\s-]+/).filter(Boolean).slice(0, 2).map(word => word[0]).join("").toUpperCase();
 }
@@ -134,9 +97,9 @@ function render() {
 
 async function loadApis() {
   try {
-    const response = await fetch("../README.md", { cache: "no-store" });
-    if (!response.ok) throw new Error("README unavailable");
-    apis = parseReadme(await response.text());
+    const response = await fetch("./apis.json", { cache: "no-store" });
+    if (!response.ok) throw new Error("API directory unavailable");
+    apis = await response.json();
   } catch {
     apis = fallbackApis.map(([name, category, auth, useCase, endpoint, docs]) =>
       ({ name, category, auth, useCase, endpoint, docs, method: "GET" }));

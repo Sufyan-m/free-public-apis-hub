@@ -1,0 +1,488 @@
+[
+  {
+    "name": "Jikan API",
+    "category": "Anime & Manga",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.jikan.moe/v4/anime?q=naruto&limit=1",
+    "docs": "https://docs.api.jikan.moe/",
+    "useCase": "Anime search bot"
+  },
+  {
+    "name": "Kitsu API",
+    "category": "Anime & Manga",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://kitsu.io/api/edge/anime?page%5Blimit%5D=5",
+    "docs": "https://hummingbird-me.github.io/api-docs/",
+    "useCase": "Anime catalog viewer"
+  },
+  {
+    "name": "AniList GraphQL",
+    "category": "Anime & Manga",
+    "auth": "🟢 No Key",
+    "method": "POST (GraphQL)",
+    "endpoint": "https://graphql.anilist.co",
+    "docs": "https://docs.anilist.co/",
+    "useCase": "Anime recommendation app"
+  },
+  {
+    "name": "MangaDex API",
+    "category": "Anime & Manga",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.mangadex.org/manga?limit=5&includes%5B%5D=cover_art",
+    "docs": "https://api.mangadex.org/docs/",
+    "useCase": "Manga discovery tool"
+  },
+  {
+    "name": "Nekos.best",
+    "category": "Anime & Manga",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://nekos.best/api/v2/neko",
+    "docs": "https://nekos.best/",
+    "useCase": "Anime image fetcher"
+  },
+  {
+    "name": "PokéAPI",
+    "category": "Gaming & Esports",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://pokeapi.co/api/v2/pokemon/pikachu",
+    "docs": "https://pokeapi.co/",
+    "useCase": "Pokémon explorer"
+  },
+  {
+    "name": "FreeToGame",
+    "category": "Gaming & Esports",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://www.freetogame.com/api/games",
+    "docs": "https://www.freetogame.com/api-doc",
+    "useCase": "Free PC games finder"
+  },
+  {
+    "name": "CheapShark",
+    "category": "Gaming & Esports",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://www.cheapshark.com/api/1.0/deals?storeID=1",
+    "docs": "https://apidocs.cheapshark.com/",
+    "useCase": "Game deals tracker"
+  },
+  {
+    "name": "Chess.com Published Data",
+    "category": "Gaming & Esports",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.chess.com/pub/player/hikaru",
+    "docs": "https://www.chess.com/news/view/published-data-api",
+    "useCase": "Chess stats dashboard"
+  },
+  {
+    "name": "OpenDota",
+    "category": "Gaming & Esports",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.opendota.com/api/heroStats",
+    "docs": "https://docs.opendota.com/",
+    "useCase": "Dota 2 statistics app"
+  },
+  {
+    "name": "TypeMatchup",
+    "category": "Gaming & Esports",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://www.typematchup.org/api/agent/search?q=garchomp",
+    "docs": "https://www.typematchup.org/openapi.json",
+    "useCase": "Pokémon type lookup CLI"
+  },
+  {
+    "name": "Binance API",
+    "category": "Cryptocurrency & Market Data",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
+    "docs": "https://developers.binance.com/docs/binance-spot-api-docs",
+    "useCase": "Crypto price tracker"
+  },
+  {
+    "name": "Bitpont",
+    "category": "Cryptocurrency & Market Data",
+    "auth": "🟢 No Key (public reads)",
+    "method": "GET",
+    "endpoint": "https://www.bitpont.com/api/v1/read/options.contracts?currency=ETH&limit=3",
+    "docs": "https://www.bitpont.com/developers/api-reference/",
+    "useCase": "ETH options expiry calendar"
+  },
+  {
+    "name": "CoinPaprika",
+    "category": "Cryptocurrency & Market Data",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+    "docs": "https://docs.coinpaprika.com/",
+    "useCase": "Crypto market dashboard"
+  },
+  {
+    "name": "CoinGecko",
+    "category": "Cryptocurrency & Market Data",
+    "auth": "🟢 No Key (strict) / 🟡 Free Key",
+    "method": "GET",
+    "endpoint": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",
+    "docs": "https://docs.coingecko.com/",
+    "useCase": "Crypto portfolio viewer"
+  },
+  {
+    "name": "TronixRent",
+    "category": "Cryptocurrency & Market Data",
+    "auth": "🟢 No Key (quotes only)",
+    "method": "GET",
+    "endpoint": "https://tronix.rent/v1/dashboard",
+    "docs": "https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0",
+    "useCase": "TRON energy/bandwidth quotes"
+  },
+  {
+    "name": "Frankfurter",
+    "category": "Currency & Stock Market Data",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.frankfurter.dev/v2/rates?base=USD&quotes=PKR",
+    "docs": "https://frankfurter.dev/",
+    "useCase": "Currency converter"
+  },
+  {
+    "name": "Alpha Vantage",
+    "category": "Currency & Stock Market Data",
+    "auth": "🟡 Free Key",
+    "method": "GET",
+    "endpoint": "https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=YOUR_API_KEY",
+    "docs": "https://www.alphavantage.co/documentation/",
+    "useCase": "Stock market dashboard"
+  },
+  {
+    "name": "Open-Meteo Weather",
+    "category": "Weather & Air Quality",
+    "auth": "🟢 No Key (non-commercial)",
+    "method": "GET",
+    "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=24.8607&longitude=67.0011&current=temperature_2m,relative_humidity_2m,wind_speed_10m",
+    "docs": "https://open-meteo.com/en/docs",
+    "useCase": "Local weather app"
+  },
+  {
+    "name": "Open-Meteo Air Quality",
+    "category": "Weather & Air Quality",
+    "auth": "🟢 No Key (non-commercial)",
+    "method": "GET",
+    "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=24.8607&longitude=67.0011&current=pm10,pm2_5,us_aqi",
+    "docs": "https://open-meteo.com/en/docs/air-quality-api",
+    "useCase": "Air quality dashboard"
+  },
+  {
+    "name": "Sunrise-Sunset",
+    "category": "Geolocation, IP & Country Data",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.sunrise-sunset.org/json?lat=24.8607&lng=67.0011&formatted=0",
+    "docs": "https://sunrise-sunset.org/api",
+    "useCase": "Sunrise & sunset tracker"
+  },
+  {
+    "name": "Open-Meteo Geocoding",
+    "category": "Geolocation, IP & Country Data",
+    "auth": "🟢 No Key (non-commercial)",
+    "method": "GET",
+    "endpoint": "https://geocoding-api.open-meteo.com/v1/search?name=Karachi&count=5&language=en&format=json",
+    "docs": "https://open-meteo.com/en/docs/geocoding-api",
+    "useCase": "City & coordinate search"
+  },
+  {
+    "name": "IPify",
+    "category": "Geolocation, IP & Country Data",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.ipify.org?format=json",
+    "docs": "https://www.ipify.org/",
+    "useCase": "Public IP lookup utility"
+  },
+  {
+    "name": "REST Countries",
+    "category": "Geolocation, IP & Country Data",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://restcountries.com/v3.1/name/pakistan",
+    "docs": "https://restcountries.com/",
+    "useCase": "Country data explorer"
+  },
+  {
+    "name": "Datamuse",
+    "category": "AI, LLMs & Language",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.datamuse.com/words?rel_syn=happy",
+    "docs": "https://www.datamuse.com/api/",
+    "useCase": "Vocabulary & word-finding tool"
+  },
+  {
+    "name": "Google Gemini",
+    "category": "AI, LLMs & Language",
+    "auth": "🟡 Free Key",
+    "method": "POST",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+    "docs": "https://ai.google.dev/gemini-api/docs",
+    "useCase": "AI chatbot & assistant"
+  },
+  {
+    "name": "Groq Cloud",
+    "category": "AI, LLMs & Language",
+    "auth": "🟡 Free Key",
+    "method": "GET / POST",
+    "endpoint": "https://api.groq.com/openai/v1/models",
+    "docs": "https://console.groq.com/docs/overview",
+    "useCase": "Fast LLM inference app"
+  },
+  {
+    "name": "Hugging Face Inference",
+    "category": "AI, LLMs & Language",
+    "auth": "🟡 Free Key",
+    "method": "POST",
+    "endpoint": "https://router.huggingface.co/v1/chat/completions",
+    "docs": "https://huggingface.co/docs/inference-providers/index",
+    "useCase": "Multi-provider NLP app"
+  },
+  {
+    "name": "OpenRouter",
+    "category": "AI, LLMs & Language",
+    "auth": "🟡 Free Key (catalog public)",
+    "method": "GET / POST",
+    "endpoint": "https://openrouter.ai/api/v1/models",
+    "docs": "https://openrouter.ai/docs/quickstart",
+    "useCase": "Multi-model AI router"
+  },
+  {
+    "name": "GitHub REST API",
+    "category": "Developer Tools, Testing & QR Codes",
+    "auth": "🟢 No Key (token for higher limits)",
+    "method": "GET",
+    "endpoint": "https://api.github.com/users/Sufyan-m",
+    "docs": "https://docs.github.com/en/rest",
+    "useCase": "GitHub profile analyzer"
+  },
+  {
+    "name": "JSONPlaceholder",
+    "category": "Developer Tools, Testing & QR Codes",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://jsonplaceholder.typicode.com/posts/1",
+    "docs": "https://jsonplaceholder.typicode.com/guide/",
+    "useCase": "REST client practice"
+  },
+  {
+    "name": "HTTPBin",
+    "category": "Developer Tools, Testing & QR Codes",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://httpbin.org/get",
+    "docs": "https://httpbin.org/",
+    "useCase": "HTTP header & request tester"
+  },
+  {
+    "name": "QR Server API",
+    "category": "Developer Tools, Testing & QR Codes",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=HelloWorld",
+    "docs": "https://goqr.me/api/",
+    "useCase": "QR code generator"
+  },
+  {
+    "name": "TVMaze",
+    "category": "Movies & TV Shows",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.tvmaze.com/search/shows?q=breaking+bad",
+    "docs": "https://www.tvmaze.com/api",
+    "useCase": "TV series search tool"
+  },
+  {
+    "name": "OMDb API",
+    "category": "Movies & TV Shows",
+    "auth": "🟡 Free Key",
+    "method": "GET",
+    "endpoint": "https://www.omdbapi.com/?t=Inception&apikey=YOUR_API_KEY",
+    "docs": "https://www.omdbapi.com/",
+    "useCase": "Movie metadata dashboard"
+  },
+  {
+    "name": "MusicBrainz",
+    "category": "Music & Audio",
+    "auth": "🟢 No Key (`User-Agent` required)",
+    "method": "GET",
+    "endpoint": "https://musicbrainz.org/ws/2/artist/?query=artist:radiohead&fmt=json",
+    "docs": "https://musicbrainz.org/doc/MusicBrainz_API",
+    "useCase": "Music metadata explorer"
+  },
+  {
+    "name": "iTunes Search API",
+    "category": "Music & Audio",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://itunes.apple.com/search?term=linkin+park&entity=song&limit=5",
+    "docs": "https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/",
+    "useCase": "Music & album search app"
+  },
+  {
+    "name": "TheAudioDB",
+    "category": "Music & Audio",
+    "auth": "🟡 Public Test Key / Free Tier",
+    "method": "GET",
+    "endpoint": "https://www.theaudiodb.com/api/v1/json/123/search.php?s=coldplay",
+    "docs": "https://www.theaudiodb.com/free_music_api",
+    "useCase": "Artist bio & discography app"
+  },
+  {
+    "name": "Wikipedia REST API",
+    "category": "Books & Knowledge",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://en.wikipedia.org/api/rest_v1/page/summary/Python_(programming_language)",
+    "docs": "https://en.wikipedia.org/api/rest_v1/",
+    "useCase": "Topic summary tool"
+  },
+  {
+    "name": "Open Library",
+    "category": "Books & Knowledge",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://openlibrary.org/search.json?q=python",
+    "docs": "https://openlibrary.org/developers/api",
+    "useCase": "Book search utility"
+  },
+  {
+    "name": "SpaceX API",
+    "category": "Science, Space & Biodiversity",
+    "auth": "🟢 No Key *(Archived / Unreliable)*",
+    "method": "GET",
+    "endpoint": "https://api.spacexdata.com/v4/launches/latest",
+    "docs": "https://github.com/r-spacex/SpaceX-API",
+    "useCase": "Historical launch reference"
+  },
+  {
+    "name": "GBIF API",
+    "category": "Science, Space & Biodiversity",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.gbif.org/v1/species/match?name=Panthera+tigris",
+    "docs": "https://techdocs.gbif.org/en/openapi/",
+    "useCase": "Species & biodiversity lookup"
+  },
+  {
+    "name": "NASA Open APIs",
+    "category": "Science, Space & Biodiversity",
+    "auth": "🟡 Free Key (`DEMO_KEY` limited)",
+    "method": "GET",
+    "endpoint": "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY",
+    "docs": "https://api.nasa.gov/",
+    "useCase": "Astronomy picture explorer"
+  },
+  {
+    "name": "TheMealDB",
+    "category": "Food & Nutrition",
+    "auth": "🟢 No Key (test key `1`)",
+    "method": "GET",
+    "endpoint": "https://www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata",
+    "docs": "https://www.themealdb.com/api.php",
+    "useCase": "Recipe finder"
+  },
+  {
+    "name": "Open Food Facts",
+    "category": "Food & Nutrition",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://world.openfoodfacts.org/api/v2/product/737628064502.json",
+    "docs": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
+    "useCase": "Barcode & nutrition lookup"
+  },
+  {
+    "name": "Fruityvice",
+    "category": "Food & Nutrition",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://www.fruityvice.com/api/fruit/all",
+    "docs": "https://www.fruityvice.com/",
+    "useCase": "Fruit nutrition explorer"
+  },
+  {
+    "name": "USDA FoodData Central",
+    "category": "Food & Nutrition",
+    "auth": "🟡 Free Key (`DEMO_KEY` limited)",
+    "method": "GET",
+    "endpoint": "https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY&query=apple",
+    "docs": "https://fdc.nal.usda.gov/api-guide.html",
+    "useCase": "Food nutrient database"
+  },
+  {
+    "name": "wger Workout Manager",
+    "category": "Health & Fitness Information",
+    "auth": "🟢 No Key (public) / 🟡 Free Token (user data)",
+    "method": "GET",
+    "endpoint": "https://wger.de/api/v2/exerciseinfo/?language=2&limit=5",
+    "docs": "https://wger.de/en/software/api",
+    "useCase": "Exercise reference app"
+  },
+  {
+    "name": "Health Vietnam",
+    "category": "Health & Fitness Information",
+    "auth": "🟢 No Key *(Cloudflare-gated)*",
+    "method": "GET",
+    "endpoint": "https://healthvietnam.com/api/search.json?q=diabetes",
+    "docs": "https://healthvietnam.com/en/ai-agent",
+    "useCase": "Health knowledge lookup"
+  },
+  {
+    "name": "Open Trivia DB",
+    "category": "Fun, Trivia & Animals",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://opentdb.com/api.php?amount=10&type=multiple",
+    "docs": "https://opentdb.com/api_config.php",
+    "useCase": "Quiz game generator"
+  },
+  {
+    "name": "JokeAPI",
+    "category": "Fun, Trivia & Animals",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://v2.jokeapi.dev/joke/Programming?type=single",
+    "docs": "https://jokeapi.dev/",
+    "useCase": "Developer joke bot"
+  },
+  {
+    "name": "Advice Slip",
+    "category": "Fun, Trivia & Animals",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://api.adviceslip.com/advice",
+    "docs": "https://api.adviceslip.com/",
+    "useCase": "Random advice utility"
+  },
+  {
+    "name": "Dog CEO API",
+    "category": "Fun, Trivia & Animals",
+    "auth": "🟢 No Key",
+    "method": "GET",
+    "endpoint": "https://dog.ceo/api/breeds/image/random",
+    "docs": "https://dog.ceo/dog-api/",
+    "useCase": "Random dog image fetcher"
+  },
+  {
+    "name": "TheCatAPI",
+    "category": "Fun, Trivia & Animals",
+    "auth": "🟡 Free Key (1 random image without key)",
+    "method": "GET",
+    "endpoint": "https://api.thecatapi.com/v1/images/search",
+    "docs": "https://thecatapi.com/",
+    "useCase": "Cat breed & image explorer"
+  }
+]
