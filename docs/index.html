@@ -3,50 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover 54 free public APIs across 15 categories.">
-  <title>Free Public APIs Hub</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="A hands-on field guide to 54 public APIs, with beginner-friendly project ideas.">
+  <meta name="theme-color" content="#f3f0e7">
+  <title>Free Public APIs Hub — Field Guide</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="nav-wrap">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="./" aria-label="Free Public APIs Hub home">
-        <span class="brand-mark">&lt;/&gt;</span>
-        <span>API<span>Hub</span></span>
+        <span class="brand-mark">API<span>·</span></span>
+        <span>Free Public APIs <span class="brand-tail">/ field guide</span></span>
       </a>
       <div class="nav-links">
-        <a class="active" href="#directory">Directory</a>
-        <a href="https://github.com/Sufyan-m/free-public-apis-hub#quick-start" target="_blank" rel="noreferrer">Get Started</a>
-        <a href="https://github.com/Sufyan-m/free-public-apis-hub" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="active" href="#directory">The directory</a>
+        <a href="#starter-notes">Starter notes</a>
+        <a href="https://github.com/Sufyan-m/free-public-apis-hub" target="_blank" rel="noreferrer">Source ↗</a>
       </div>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
-        <span id="themeIcon">☾</span>
+        <span id="themeIcon">◐</span>
       </button>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-glow hero-glow-one"></div>
-      <div class="hero-glow hero-glow-two"></div>
-      <div class="container hero-content">
-        <div class="eyebrow"><span></span> Curated developer resources</div>
-        <h1>Discover powerful APIs.<br><span>Build something great.</span></h1>
-        <p>Explore a curated collection of free APIs for your next app, side project, or experiment.</p>
-
-        <div class="search-shell">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="Search APIs, categories, or use cases..." autocomplete="off">
-          <kbd>/</kbd>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-mark">✳</span> A small, growing collection · Est. 2026</div>
+          <h1>Find an API.<br><em>Make it useful.</em></h1>
+          <p class="hero-copy">A practical field guide to public APIs: what they do, what they need, and a first idea for making something with them.</p>
+          <a class="hero-link" href="#directory">Browse the collection <span>↓</span></a>
+          <div class="stats" aria-label="Directory statistics">
+            <div><strong id="apiCount">54</strong><span>things to try</span></div>
+            <div><strong id="categoryCount">15</strong><span>corners to explore</span></div>
+            <div><strong>01</strong><span>project at a time</span></div>
+          </div>
         </div>
-
-        <div class="stats" aria-label="Directory statistics">
-          <div><strong id="apiCount">54+</strong><span>APIs</span></div>
-          <div><strong id="categoryCount">15</strong><span>Categories</span></div>
-          <div><strong>100%</strong><span>Free options</span></div>
+        <aside class="hero-note" aria-label="A note for new builders">
+          <div class="note-topline"><span>FIELD NOTE No. 01</span><span>READ TIME · 2 MIN</span></div>
+          <div class="note-doodle" aria-hidden="true">
+            <span class="doodle-sun"></span><span class="doodle-line"></span>
+            <span class="doodle-dot dot-one"></span><span class="doodle-dot dot-two"></span>
+            <span class="doodle-label">idea</span>
+          </div>
+          <p class="note-quote">“Don’t collect APIs.<br>Build one tiny thing.”</p>
+          <p class="note-byline">A friendly reminder for your next project.</p>
+          <div class="note-stamp">START<br>SMALL</div>
         </div>
       </div>
     </section>
@@ -54,44 +57,69 @@
     <section class="directory container" id="directory">
       <div class="directory-heading">
         <div>
-          <span class="section-kicker">Explore</span>
-          <h2>API Directory</h2>
+          <span class="section-kicker">The collection <span>↘</span></span>
+          <h2>Pick a starting point.</h2>
+          <p class="section-intro">Every entry includes an example endpoint. Start with “No key” if this is your first call.</p>
         </div>
-        <div class="view-toggle" aria-label="Layout options">
-          <button class="grid-view active" type="button" aria-label="Grid view">
-            <span></span><span></span><span></span><span></span>
-          </button>
-        </div>
+        <div class="directory-count"><span id="directoryTotal">54</span><small>PUBLIC API<br>NOTES</small></div>
       </div>
 
-      <div class="filters" id="categoryFilters" aria-label="Category filters"></div>
-
-      <div class="results-meta">
-        <p><strong id="resultCount">0</strong> APIs found</p>
-        <label>
-          <span>Auth:</span>
+      <div class="search-row">
+        <label class="search-shell">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Try “weather”, “books”, “no key”..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <label class="auth-select">
+          <span>Access</span>
           <select id="authFilter">
-            <option value="all">All APIs</option>
-            <option value="no-key">No Key</option>
-            <option value="key">Free Key</option>
+            <option value="all">Any kind</option>
+            <option value="no-key">No key needed</option>
+            <option value="key">Free key</option>
           </select>
         </label>
       </div>
 
+      <div class="filters-wrap">
+        <span class="filter-label">Browse by subject</span>
+        <div class="filters" id="categoryFilters" aria-label="Category filters"></div>
+      </div>
+
+      <div class="results-meta">
+        <p><span id="resultCount">0</span> entries <span class="meta-divider">/</span> sorted by the README</p>
+        <span class="legend"><i></i> no key <i class="legend-key"></i> key needed</span>
+      </div>
+
       <div class="api-grid" id="apiGrid" aria-live="polite"></div>
       <div class="empty-state" id="emptyState" hidden>
-        <div>⌕</div>
-        <h3>No APIs found</h3>
-        <p>Try another search or category.</p>
+        <div>Nothing in this notebook yet.</div>
+        <p>Try a shorter search or choose another subject.</p>
+      </div>
+    </section>
+
+    <section class="starter-notes" id="starter-notes">
+      <div class="container notes-layout">
+        <div class="notes-heading">
+          <span class="section-kicker">A note for the next build</span>
+          <h2>Keep your first project<br><em>delightfully small.</em></h2>
+          <p>You don’t need to know every framework before you begin. Pick one question, get one answer from an API, and show it on a page.</p>
+          <a href="https://github.com/Sufyan-m/free-public-apis-hub#quick-start" target="_blank" rel="noreferrer" class="notes-link">See the Python quick start ↗</a>
+        </div>
+        <ol class="build-steps">
+          <li><span class="step-number">01</span><div><h3>Choose something you like</h3><p>Anime, football, weather, books—curiosity is a better fuel than a trendy idea.</p></div></li>
+          <li><span class="step-number">02</span><div><h3>Make one request</h3><p>Try a “No Key” endpoint. Print the result first; understand it before decorating it.</p></div></li>
+          <li><span class="step-number">03</span><div><h3>Show one useful detail</h3><p>Display a title, a temperature, or a picture. Add one feature only when the first works.</p></div></li>
+        </ol>
+        <div class="note-footer"><span>GOOD CODE GROWS ONE WORKING PIECE AT A TIME.</span><span>— SUFYAN’S FIELD NOTES</span></div>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
-      <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>API<span>Hub</span></span></a>
-      <p>Built for developers, by <a href="https://github.com/Sufyan-m" target="_blank" rel="noreferrer">Sufyan</a>.</p>
-      <a class="footer-link" href="https://github.com/Sufyan-m/free-public-apis-hub" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+      <a class="brand" href="./"><span class="brand-mark">API<span>·</span></span><span>Free Public APIs <span class="brand-tail">/ field guide</span></span></a>
+      <p>Made while learning, by <a href="https://github.com/Sufyan-m" target="_blank" rel="noreferrer">Sufyan</a> · Karachi</p>
+      <a class="footer-link" href="https://github.com/Sufyan-m/free-public-apis-hub" target="_blank" rel="noreferrer">Source & contributions ↗</a>
     </div>
   </footer>
 

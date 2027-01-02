@@ -105,7 +105,8 @@ async function loadApis() {
       ({ name, category, auth, useCase, endpoint, docs, method: "GET" }));
   }
 
-  document.getElementById("apiCount").textContent = apis.length ? `${apis.length}+` : "54+";
+  document.getElementById("apiCount").textContent = apis.length || 54;
+  document.getElementById("directoryTotal").textContent = apis.length || 54;
   document.getElementById("categoryCount").textContent = new Set(apis.map(api => api.category)).size;
   renderFilters();
   render();
@@ -125,12 +126,12 @@ const themeIcon = document.getElementById("themeIcon");
 const savedTheme = localStorage.getItem("apihub-theme");
 if (savedTheme === "dark") {
   document.documentElement.dataset.theme = "dark";
-  themeIcon.textContent = "☀";
+  themeIcon.textContent = "☼";
 }
 themeToggle.addEventListener("click", () => {
   const dark = document.documentElement.dataset.theme !== "dark";
   document.documentElement.dataset.theme = dark ? "dark" : "";
-  themeIcon.textContent = dark ? "☀" : "☾";
+  themeIcon.textContent = dark ? "☼" : "◐";
   localStorage.setItem("apihub-theme", dark ? "dark" : "light");
 });
 
