@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover 54 free public APIs across 15 categories.">
+  <title>Free Public APIs Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="./" aria-label="Free Public APIs Hub home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>API<span>Hub</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="active" href="#directory">Directory</a>
+        <a href="https://github.com/Sufyan-m/free-public-apis-hub#quick-start" target="_blank" rel="noreferrer">Get Started</a>
+        <a href="https://github.com/Sufyan-m/free-public-apis-hub" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span id="themeIcon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span></span> Curated developer resources</div>
+        <h1>Discover powerful APIs.<br><span>Build something great.</span></h1>
+        <p>Explore a curated collection of free APIs for your next app, side project, or experiment.</p>
+
+        <div class="search-shell">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search APIs, categories, or use cases..." autocomplete="off">
+          <kbd>/</kbd>
+        </div>
+
+        <div class="stats" aria-label="Directory statistics">
+          <div><strong id="apiCount">54+</strong><span>APIs</span></div>
+          <div><strong id="categoryCount">15</strong><span>Categories</span></div>
+          <div><strong>100%</strong><span>Free options</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="directory container" id="directory">
+      <div class="directory-heading">
+        <div>
+          <span class="section-kicker">Explore</span>
+          <h2>API Directory</h2>
+        </div>
+        <div class="view-toggle" aria-label="Layout options">
+          <button class="grid-view active" type="button" aria-label="Grid view">
+            <span></span><span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="filters" id="categoryFilters" aria-label="Category filters"></div>
+
+      <div class="results-meta">
+        <p><strong id="resultCount">0</strong> APIs found</p>
+        <label>
+          <span>Auth:</span>
+          <select id="authFilter">
+            <option value="all">All APIs</option>
+            <option value="no-key">No Key</option>
+            <option value="key">Free Key</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="api-grid" id="apiGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <div>⌕</div>
+        <h3>No APIs found</h3>
+        <p>Try another search or category.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="./"><span class="brand-mark">&lt;/&gt;</span><span>API<span>Hub</span></span></a>
+      <p>Built for developers, by <a href="https://github.com/Sufyan-m" target="_blank" rel="noreferrer">Sufyan</a>.</p>
+      <a class="footer-link" href="https://github.com/Sufyan-m/free-public-apis-hub" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Endpoint copied</div>
+  <script src="./app.js"></script>
+</body>
+</html>
