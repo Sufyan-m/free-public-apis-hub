@@ -70,14 +70,17 @@
           <input id="searchInput" type="search" placeholder="Try “weather”, “books”, “no key”..." autocomplete="off">
           <kbd>/</kbd>
         </label>
-        <label class="auth-select">
-          <span>Access</span>
-          <select id="authFilter">
-            <option value="all">Any kind</option>
-            <option value="no-key">No key needed</option>
-            <option value="key">Free key</option>
-          </select>
-        </label>
+        <div class="directory-tools">
+          <label class="auth-select">
+            <span>Access</span>
+            <select id="authFilter">
+              <option value="all">Any kind</option>
+              <option value="no-key">No key needed</option>
+              <option value="key">Free key</option>
+            </select>
+          </label>
+          <button class="surprise-button" id="surpriseButton" type="button">Pick one <span>↗</span></button>
+        </div>
       </div>
 
       <div class="filters-wrap">
@@ -87,7 +90,10 @@
 
       <div class="results-meta">
         <p><span id="resultCount">0</span> entries <span class="meta-divider">/</span> sorted by the README</p>
-        <span class="legend"><i></i> no key <i class="legend-key"></i> key needed</span>
+        <div class="results-tools">
+          <button class="saved-toggle" id="savedToggle" type="button" aria-pressed="false">☆ Saved <span id="savedCount">0</span></button>
+          <span class="legend"><i></i> no key <i class="legend-key"></i> key needed</span>
+        </div>
       </div>
 
       <div class="api-grid" id="apiGrid" aria-live="polite"></div>

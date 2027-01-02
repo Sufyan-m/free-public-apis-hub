@@ -8,6 +8,8 @@ const toast = document.getElementById("toast");
 
 let apis = [];
 let activeCategory = "All";
+let showSavedOnly = false;
+let savedApis = new Set(JSON.parse(localStorage.getItem("apihub-saved-apis") || "[]"));
 
 const fallbackApis = [
   ["Jikan API", "Anime & Manga", "🟢 No Key", "Anime search bot", "https://api.jikan.moe/v4/anime?q=naruto&limit=1", "https://docs.api.jikan.moe/"],
@@ -43,6 +45,7 @@ function renderFilters() {
 
 function cardTemplate(api) {
   const noKey = isNoKey(api.auth);
+  const saved = savedApis.has(api.name);
   return `
     <article class="api-card">
       <div class="card-top">
@@ -55,6 +58,7 @@ function cardTemplate(api) {
       <div class="card-actions">
         <button type="button" data-copy="${api.endpoint.replace(/"/g, "&quot;")}">Copy endpoint</button>
         <a href="${api.docs}" target="_blank" rel="noreferrer">Docs ↗</a>
+        <button class="save-api ${saved ? "is-saved" : ""}" type="button" data-save="${api.name}" aria-pressed="${saved}">${saved ? "★ Saved" : "☆ Save"}</button>
       </div>
     </article>
   `;
@@ -66,13 +70,23 @@ function render() {
   const filtered = apis.filter(api => {
     const matchesCategory = activeCategory === "All" || api.category === activeCategory;
     const matchesAuth = auth === "all" || (auth === "no-key" ? isNoKey(api.auth) : !isNoKey(api.auth));
+    const matchesSaved = !showSavedOnly || savedApis.has(api.name);
     const haystack = `${api.name} ${api.category} ${api.useCase} ${api.auth}`.toLowerCase();
-    return matchesCategory && matchesAuth && (!query || haystack.includes(query));
+    return matchesCategory && matchesAuth && matchesSaved && (!query || haystack.includes(query));
   });
 
   grid.innerHTML = filtered.map(cardTemplate).join("");
   resultCount.textContent = filtered.length;
+  document.getElementById("savedCount").textContent = savedApis.size;
+  document.getElementById("savedToggle").setAttribute("aria-pressed", String(showSavedOnly));
+  document.getElementById("savedToggle").innerHTML = `${showSavedOnly ? "★ Showing saved" : "☆ Saved"} <span>${savedApis.size}</span>`;
   emptyState.hidden = filtered.length !== 0;
+  emptyState.firstElementChild.textContent = showSavedOnly && savedApis.size === 0
+    ? "No saved APIs yet."
+    : "Nothing in this notebook yet.";
+  emptyState.lastElementChild.textContent = showSavedOnly && savedApis.size === 0
+    ? "Tap ☆ Save on an API to keep it here."
+    : "Try a shorter search or choose another subject.";
 
   grid.querySelectorAll("[data-copy]").forEach(button => {
     button.addEventListener("click", async () => {
@@ -91,6 +105,16 @@ function render() {
         toast.classList.add("show");
         setTimeout(() => toast.classList.remove("show"), 1800);
       }
+    });
+  });
+
+  grid.querySelectorAll("[data-save]").forEach(button => {
+    button.addEventListener("click", () => {
+      const name = button.dataset.save;
+      if (savedApis.has(name)) savedApis.delete(name);
+      else savedApis.add(name);
+      localStorage.setItem("apihub-saved-apis", JSON.stringify([...savedApis]));
+      render();
     });
   });
 }
@@ -114,6 +138,25 @@ async function loadApis() {
 
 searchInput.addEventListener("input", render);
 authFilter.addEventListener("change", render);
+document.getElementById("savedToggle").addEventListener("click", () => {
+  showSavedOnly = !showSavedOnly;
+  render();
+});
+document.getElementById("surpriseButton").addEventListener("click", () => {
+  const choices = apis.filter(api => isNoKey(api.auth));
+  if (choices.length === 0) return;
+  const pick = choices[Math.floor(Math.random() * choices.length)];
+  activeCategory = "All";
+  showSavedOnly = false;
+  searchInput.value = pick.name;
+  authFilter.value = "all";
+  renderFilters();
+  render();
+  document.querySelector(".api-card")?.scrollIntoView({ behavior: "smooth", block: "center" });
+  toast.textContent = `Random pick: ${pick.name}`;
+  toast.classList.add("show");
+  setTimeout(() => toast.classList.remove("show"), 1800);
+});
 document.addEventListener("keydown", event => {
   if (event.key === "/" && document.activeElement !== searchInput) {
     event.preventDefault();
