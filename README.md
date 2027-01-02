@@ -12,6 +12,7 @@ A curated, documentation-first directory of public APIs for developers, students
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
+[**Live Website**](https://sufyan-m.github.io/free-public-apis-hub/) ·
 [Explore the API Directory](#api-directory) · [Quick Start](#quick-start) · [Authentication Guide](#authentication-and-api-usage-guide) · [Expansion Roadmap](#expansion-roadmap) · [Contributing](#contributing)
 
 </div>
